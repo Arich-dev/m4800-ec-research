@@ -29,6 +29,8 @@ Independent, work-in-progress static reverse engineering of the Dell Precision M
 
 **New:** [BIOS initialization and battery-dependent policy](docs/bios-throttling-driver.md) ties the A25 DellThrottlingDriver to BF selection and identifies the secondary key as nominal battery energy. The large-battery row can reach a calculated 32 W PL1 after six qualifying derating events. This closely matches the reported ceiling but is not a runtime diagnosis. An AC-only comparison is the next non-flash test. [Offline BF decoder](tools/decode-bf-profile.py).
 
+**Further findings:** [Hybrid-power evidence, event dispatch and ACPI interfaces](docs/hybrid-power-and-event-path.md) confirms the 20% battery policy threshold (25% hysteresis), traces the queued derating event, identifies the ordinary Dell thermal-profile interface, and shows identical power tables and derating instructions in older EC A11. [Offline historical comparison](tools/compare-ec-policy.py).
+
 The exact ICCMAX field units, event source, and runtime state on A26 are outstanding. 
 
 ## Scope
