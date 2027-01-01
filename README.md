@@ -16,6 +16,19 @@ Independent, work-in-progress static reverse engineering of the Dell Precision M
 - The BF initialization command selects policy profiles; fan and sensor configuration paths have been traced.
 - See [initial findings](docs/ec-initial.md) and [mailbox dispatch map](data/mailbox_dispatch_table.csv).
 
+## Latest progress — 2027-01-01
+
+**Major finding:** the EC uses PECI to program package PL1, PL2 and configurable ICCMAX directly. A hardware-event path also reduces the policy's four limit fields and schedules a PROCHOT holdoff timer. This is a plausible contributor to persistent EDP CURRENT throttling, not yet a confirmed root cause on hardware.
+
+- [Power-policy and PECI investigation](docs/peci-power-policy.md): addresses, evidence, uncertainty and next steps.
+- [Power-profile rows](data/power-profiles.csv): 96 extracted rows across three BF profiles and two variants.
+- [Function map](data/function-map.json): 1,173 identified or candidate functions; 33,074 decoded instructions.
+- [Direct call graph](data/call-graph.json): 3,150 edges, represented as [call site, caller entry, target], decimal addresses. This excludes many indirect calls and is not a completeness claim.
+- Reproduce power table extraction offline:
+  `python tools/export-power-profiles.py /path/to/M4800_EC_A14.bin --out power-profiles.csv`.
+
+The exact ICCMAX field units, event source, and runtime state on A26 are outstanding. 
+
 ## Scope
 
 Research only, not a modified EC firmware or a flashing guide. A25/A14 static findings do not establish A26 runtime behavior. Function boundaries and inferred names may be incomplete or wrong. No thermal protection bypass, hardware writes or firmware patches have been tested.
