@@ -1,0 +1,6 @@
+*.bin
+*.exe
+*.gpr
+*.rep/
+*.zip
+__pycache__/
