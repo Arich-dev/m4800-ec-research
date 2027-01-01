@@ -1,0 +1,5867 @@
+[
+  {
+    "address": 0,
+    "name": "reset_entry_candidate",
+    "bytes": 136
+  },
+  {
+    "address": 192,
+    "name": "FUN_ram_000000c0",
+    "bytes": 16
+  },
+  {
+    "address": 240,
+    "name": "FUN_ram_000000f0",
+    "bytes": 16
+  },
+  {
+    "address": 288,
+    "name": "FUN_ram_00000120",
+    "bytes": 32
+  },
+  {
+    "address": 320,
+    "name": "FUN_ram_00000140",
+    "bytes": 118
+  },
+  {
+    "address": 452,
+    "name": "FUN_ram_000001c4",
+    "bytes": 42
+  },
+  {
+    "address": 520,
+    "name": "FUN_ram_00000208",
+    "bytes": 54
+  },
+  {
+    "address": 664,
+    "name": "FUN_ram_00000298",
+    "bytes": 140
+  },
+  {
+    "address": 804,
+    "name": "FUN_ram_00000324",
+    "bytes": 106
+  },
+  {
+    "address": 912,
+    "name": "startup_target",
+    "bytes": 470
+  },
+  {
+    "address": 1384,
+    "name": "FUN_ram_00000568",
+    "bytes": 90
+  },
+  {
+    "address": 1476,
+    "name": "FUN_ram_000005c4",
+    "bytes": 162
+  },
+  {
+    "address": 1640,
+    "name": "FUN_ram_00000668",
+    "bytes": 16
+  },
+  {
+    "address": 1656,
+    "name": "FUN_ram_00000678",
+    "bytes": 28
+  },
+  {
+    "address": 1684,
+    "name": "FUN_ram_00000694",
+    "bytes": 64
+  },
+  {
+    "address": 1748,
+    "name": "FUN_ram_000006d4",
+    "bytes": 36
+  },
+  {
+    "address": 1784,
+    "name": "FUN_ram_000006f8",
+    "bytes": 24
+  },
+  {
+    "address": 4096,
+    "name": "application_start",
+    "bytes": 8
+  },
+  {
+    "address": 4416,
+    "name": "application_start",
+    "bytes": 324
+  },
+  {
+    "address": 5376,
+    "name": "FUN_ram_00001500",
+    "bytes": 16
+  },
+  {
+    "address": 5424,
+    "name": "FUN_ram_00001530",
+    "bytes": 16
+  },
+  {
+    "address": 5472,
+    "name": "FUN_ram_00001560",
+    "bytes": 32
+  },
+  {
+    "address": 5504,
+    "name": "FUN_ram_00001580",
+    "bytes": 8
+  },
+  {
+    "address": 5512,
+    "name": "FUN_ram_00001588",
+    "bytes": 130
+  },
+  {
+    "address": 5636,
+    "name": "FUN_ram_00001604",
+    "bytes": 42
+  },
+  {
+    "address": 5680,
+    "name": "FUN_ram_00001630",
+    "bytes": 176
+  },
+  {
+    "address": 5880,
+    "name": "FUN_ram_000016f8",
+    "bytes": 102
+  },
+  {
+    "address": 6288,
+    "name": "FUN_ram_00001890",
+    "bytes": 16
+  },
+  {
+    "address": 6304,
+    "name": "FUN_ram_000018a0",
+    "bytes": 12
+  },
+  {
+    "address": 6316,
+    "name": "timer_insert_sorted",
+    "bytes": 156
+  },
+  {
+    "address": 6544,
+    "name": "FUN_ram_00001990",
+    "bytes": 136
+  },
+  {
+    "address": 6680,
+    "name": "FUN_ram_00001a18",
+    "bytes": 62
+  },
+  {
+    "address": 6744,
+    "name": "FUN_ram_00001a58",
+    "bytes": 28
+  },
+  {
+    "address": 6776,
+    "name": "FUN_ram_00001a78",
+    "bytes": 58
+  },
+  {
+    "address": 6836,
+    "name": "FUN_ram_00001ab4",
+    "bytes": 16
+  },
+  {
+    "address": 6852,
+    "name": "FUN_ram_00001ac4",
+    "bytes": 88
+  },
+  {
+    "address": 6940,
+    "name": "FUN_ram_00001b1c",
+    "bytes": 40
+  },
+  {
+    "address": 6980,
+    "name": "FUN_ram_00001b44",
+    "bytes": 20
+  },
+  {
+    "address": 7000,
+    "name": "FUN_ram_00001b58",
+    "bytes": 30
+  },
+  {
+    "address": 7032,
+    "name": "FUN_ram_00001b78",
+    "bytes": 40
+  },
+  {
+    "address": 7072,
+    "name": "FUN_ram_00001ba0",
+    "bytes": 64
+  },
+  {
+    "address": 7136,
+    "name": "FUN_ram_00001be0",
+    "bytes": 40
+  },
+  {
+    "address": 7176,
+    "name": "FUN_ram_00001c08",
+    "bytes": 90
+  },
+  {
+    "address": 7268,
+    "name": "FUN_ram_00001c64",
+    "bytes": 70
+  },
+  {
+    "address": 7340,
+    "name": "FUN_ram_00001cac",
+    "bytes": 18
+  },
+  {
+    "address": 7360,
+    "name": "FUN_ram_00001cc0",
+    "bytes": 72
+  },
+  {
+    "address": 7432,
+    "name": "FUN_ram_00001d08",
+    "bytes": 18
+  },
+  {
+    "address": 7520,
+    "name": "FUN_ram_00001d60",
+    "bytes": 26
+  },
+  {
+    "address": 7548,
+    "name": "FUN_ram_00001d7c",
+    "bytes": 26
+  },
+  {
+    "address": 7576,
+    "name": "FUN_ram_00001d98",
+    "bytes": 26
+  },
+  {
+    "address": 7604,
+    "name": "FUN_ram_00001db4",
+    "bytes": 14
+  },
+  {
+    "address": 7620,
+    "name": "FUN_ram_00001dc4",
+    "bytes": 80
+  },
+  {
+    "address": 7700,
+    "name": "FUN_ram_00001e14",
+    "bytes": 14
+  },
+  {
+    "address": 7716,
+    "name": "FUN_ram_00001e24",
+    "bytes": 54
+  },
+  {
+    "address": 7772,
+    "name": "FUN_ram_00001e5c",
+    "bytes": 88
+  },
+  {
+    "address": 7860,
+    "name": "FUN_ram_00001eb4",
+    "bytes": 134
+  },
+  {
+    "address": 7996,
+    "name": "FUN_ram_00001f3c",
+    "bytes": 140
+  },
+  {
+    "address": 8136,
+    "name": "FUN_ram_00001fc8",
+    "bytes": 46
+  },
+  {
+    "address": 8184,
+    "name": "power_related_1ff8",
+    "bytes": 54
+  },
+  {
+    "address": 8240,
+    "name": "FUN_ram_00002030",
+    "bytes": 102
+  },
+  {
+    "address": 8344,
+    "name": "FUN_ram_00002098",
+    "bytes": 46
+  },
+  {
+    "address": 8392,
+    "name": "FUN_ram_000020c8",
+    "bytes": 92
+  },
+  {
+    "address": 8484,
+    "name": "FUN_ram_00002124",
+    "bytes": 38
+  },
+  {
+    "address": 8524,
+    "name": "FUN_ram_0000214c",
+    "bytes": 92
+  },
+  {
+    "address": 8616,
+    "name": "FUN_ram_000021a8",
+    "bytes": 36
+  },
+  {
+    "address": 8756,
+    "name": "FUN_ram_00002234",
+    "bytes": 60
+  },
+  {
+    "address": 8856,
+    "name": "FUN_ram_00002298",
+    "bytes": 24
+  },
+  {
+    "address": 8880,
+    "name": "FUN_ram_000022b0",
+    "bytes": 24
+  },
+  {
+    "address": 8904,
+    "name": "FUN_ram_000022c8",
+    "bytes": 14
+  },
+  {
+    "address": 8920,
+    "name": "FUN_ram_000022d8",
+    "bytes": 12
+  },
+  {
+    "address": 8932,
+    "name": "FUN_ram_000022e4",
+    "bytes": 14
+  },
+  {
+    "address": 8948,
+    "name": "FUN_ram_000022f4",
+    "bytes": 14
+  },
+  {
+    "address": 8964,
+    "name": "FUN_ram_00002304",
+    "bytes": 12
+  },
+  {
+    "address": 8976,
+    "name": "FUN_ram_00002310",
+    "bytes": 14
+  },
+  {
+    "address": 8992,
+    "name": "FUN_ram_00002320",
+    "bytes": 14
+  },
+  {
+    "address": 9008,
+    "name": "FUN_ram_00002330",
+    "bytes": 12
+  },
+  {
+    "address": 9020,
+    "name": "FUN_ram_0000233c",
+    "bytes": 14
+  },
+  {
+    "address": 9036,
+    "name": "FUN_ram_0000234c",
+    "bytes": 14
+  },
+  {
+    "address": 9052,
+    "name": "FUN_ram_0000235c",
+    "bytes": 48
+  },
+  {
+    "address": 9100,
+    "name": "FUN_ram_0000238c",
+    "bytes": 32
+  },
+  {
+    "address": 9132,
+    "name": "FUN_ram_000023ac",
+    "bytes": 82
+  },
+  {
+    "address": 9216,
+    "name": "FUN_ram_00002400",
+    "bytes": 102
+  },
+  {
+    "address": 9320,
+    "name": "FUN_ram_00002468",
+    "bytes": 16
+  },
+  {
+    "address": 9336,
+    "name": "FUN_ram_00002478",
+    "bytes": 150
+  },
+  {
+    "address": 9488,
+    "name": "FUN_ram_00002510",
+    "bytes": 150
+  },
+  {
+    "address": 9664,
+    "name": "FUN_ram_000025c0",
+    "bytes": 60
+  },
+  {
+    "address": 9724,
+    "name": "descriptor_handler_candidate_25fc",
+    "bytes": 54
+  },
+  {
+    "address": 9780,
+    "name": "thunk_FUN_ram_00002654",
+    "bytes": 2
+  },
+  {
+    "address": 9812,
+    "name": "FUN_ram_00002654",
+    "bytes": 40
+  },
+  {
+    "address": 9824,
+    "name": "FUN_ram_00002660",
+    "bytes": 38
+  },
+  {
+    "address": 9892,
+    "name": "FUN_ram_000026a4",
+    "bytes": 28
+  },
+  {
+    "address": 9924,
+    "name": "FUN_ram_000026c4",
+    "bytes": 70
+  },
+  {
+    "address": 10028,
+    "name": "FUN_ram_0000272c",
+    "bytes": 10
+  },
+  {
+    "address": 10040,
+    "name": "FUN_ram_00002738",
+    "bytes": 44
+  },
+  {
+    "address": 10084,
+    "name": "FUN_ram_00002764",
+    "bytes": 256
+  },
+  {
+    "address": 10340,
+    "name": "FUN_ram_00002864",
+    "bytes": 18
+  },
+  {
+    "address": 10360,
+    "name": "FUN_ram_00002878",
+    "bytes": 84
+  },
+  {
+    "address": 10444,
+    "name": "FUN_ram_000028cc",
+    "bytes": 30
+  },
+  {
+    "address": 10476,
+    "name": "FUN_ram_000028ec",
+    "bytes": 28
+  },
+  {
+    "address": 10504,
+    "name": "FUN_ram_00002908",
+    "bytes": 12
+  },
+  {
+    "address": 10516,
+    "name": "FUN_ram_00002914",
+    "bytes": 100
+  },
+  {
+    "address": 10616,
+    "name": "FUN_ram_00002978",
+    "bytes": 40
+  },
+  {
+    "address": 10856,
+    "name": "constant_zero_2a68",
+    "bytes": 4
+  },
+  {
+    "address": 10860,
+    "name": "bf_arg_get_candidate",
+    "bytes": 32
+  },
+  {
+    "address": 10900,
+    "name": "FUN_ram_00002a94",
+    "bytes": 14
+  },
+  {
+    "address": 10916,
+    "name": "FUN_ram_00002aa4",
+    "bytes": 254
+  },
+  {
+    "address": 11172,
+    "name": "FUN_ram_00002ba4",
+    "bytes": 36
+  },
+  {
+    "address": 11208,
+    "name": "FUN_ram_00002bc8",
+    "bytes": 32
+  },
+  {
+    "address": 11240,
+    "name": "FUN_ram_00002be8",
+    "bytes": 358
+  },
+  {
+    "address": 11600,
+    "name": "FUN_ram_00002d50",
+    "bytes": 74
+  },
+  {
+    "address": 12000,
+    "name": "FUN_ram_00002ee0",
+    "bytes": 20
+  },
+  {
+    "address": 12224,
+    "name": "FUN_ram_00002fc0",
+    "bytes": 54
+  },
+  {
+    "address": 12280,
+    "name": "FUN_ram_00002ff8",
+    "bytes": 50
+  },
+  {
+    "address": 12332,
+    "name": "FUN_ram_0000302c",
+    "bytes": 212
+  },
+  {
+    "address": 12652,
+    "name": "FUN_ram_0000316c",
+    "bytes": 58
+  },
+  {
+    "address": 12792,
+    "name": "FUN_ram_000031f8",
+    "bytes": 70
+  },
+  {
+    "address": 12864,
+    "name": "FUN_ram_00003240",
+    "bytes": 76
+  },
+  {
+    "address": 12940,
+    "name": "FUN_ram_0000328c",
+    "bytes": 160
+  },
+  {
+    "address": 13100,
+    "name": "FUN_ram_0000332c",
+    "bytes": 88
+  },
+  {
+    "address": 13268,
+    "name": "FUN_ram_000033d4",
+    "bytes": 136
+  },
+  {
+    "address": 13404,
+    "name": "FUN_ram_0000345c",
+    "bytes": 160
+  },
+  {
+    "address": 13564,
+    "name": "FUN_ram_000034fc",
+    "bytes": 28
+  },
+  {
+    "address": 13620,
+    "name": "FUN_ram_00003534",
+    "bytes": 38
+  },
+  {
+    "address": 13704,
+    "name": "FUN_ram_00003588",
+    "bytes": 48
+  },
+  {
+    "address": 13808,
+    "name": "FUN_ram_000035f0",
+    "bytes": 338
+  },
+  {
+    "address": 14148,
+    "name": "FUN_ram_00003744",
+    "bytes": 14
+  },
+  {
+    "address": 14164,
+    "name": "FUN_ram_00003754",
+    "bytes": 106
+  },
+  {
+    "address": 14272,
+    "name": "FUN_ram_000037c0",
+    "bytes": 72
+  },
+  {
+    "address": 14344,
+    "name": "FUN_ram_00003808",
+    "bytes": 166
+  },
+  {
+    "address": 14512,
+    "name": "FUN_ram_000038b0",
+    "bytes": 98
+  },
+  {
+    "address": 14612,
+    "name": "FUN_ram_00003914",
+    "bytes": 60
+  },
+  {
+    "address": 14672,
+    "name": "FUN_ram_00003950",
+    "bytes": 274
+  },
+  {
+    "address": 15060,
+    "name": "FUN_ram_00003ad4",
+    "bytes": 306
+  },
+  {
+    "address": 15368,
+    "name": "FUN_ram_00003c08",
+    "bytes": 46
+  },
+  {
+    "address": 15416,
+    "name": "FUN_ram_00003c38",
+    "bytes": 54
+  },
+  {
+    "address": 15512,
+    "name": "FUN_ram_00003c98",
+    "bytes": 50
+  },
+  {
+    "address": 15628,
+    "name": "FUN_ram_00003d0c",
+    "bytes": 24
+  },
+  {
+    "address": 15652,
+    "name": "FUN_ram_00003d24",
+    "bytes": 76
+  },
+  {
+    "address": 15728,
+    "name": "FUN_ram_00003d70",
+    "bytes": 58
+  },
+  {
+    "address": 15832,
+    "name": "FUN_ram_00003dd8",
+    "bytes": 52
+  },
+  {
+    "address": 15884,
+    "name": "FUN_ram_00003e0c",
+    "bytes": 152
+  },
+  {
+    "address": 16040,
+    "name": "FUN_ram_00003ea8",
+    "bytes": 54
+  },
+  {
+    "address": 16096,
+    "name": "FUN_ram_00003ee0",
+    "bytes": 120
+  },
+  {
+    "address": 16216,
+    "name": "mailbox_group_03f58",
+    "bytes": 48
+  },
+  {
+    "address": 16900,
+    "name": "FUN_ram_00004204",
+    "bytes": 72
+  },
+  {
+    "address": 16988,
+    "name": "FUN_ram_0000425c",
+    "bytes": 94
+  },
+  {
+    "address": 17084,
+    "name": "FUN_ram_000042bc",
+    "bytes": 150
+  },
+  {
+    "address": 17308,
+    "name": "FUN_ram_0000439c",
+    "bytes": 22
+  },
+  {
+    "address": 17332,
+    "name": "FUN_ram_000043b4",
+    "bytes": 78
+  },
+  {
+    "address": 17412,
+    "name": "FUN_ram_00004404",
+    "bytes": 78
+  },
+  {
+    "address": 17492,
+    "name": "FUN_ram_00004454",
+    "bytes": 64
+  },
+  {
+    "address": 17604,
+    "name": "FUN_ram_000044c4",
+    "bytes": 2
+  },
+  {
+    "address": 17612,
+    "name": "mailbox_group_044cc",
+    "bytes": 20
+  },
+  {
+    "address": 17632,
+    "name": "FUN_ram_000044e0",
+    "bytes": 50
+  },
+  {
+    "address": 17684,
+    "name": "FUN_ram_00004514",
+    "bytes": 50
+  },
+  {
+    "address": 17740,
+    "name": "FUN_ram_0000454c",
+    "bytes": 96
+  },
+  {
+    "address": 17836,
+    "name": "timer_remove_id",
+    "bytes": 30
+  },
+  {
+    "address": 17868,
+    "name": "FUN_ram_000045cc",
+    "bytes": 82
+  },
+  {
+    "address": 17952,
+    "name": "FUN_ram_00004620",
+    "bytes": 40
+  },
+  {
+    "address": 17992,
+    "name": "FUN_ram_00004648",
+    "bytes": 10
+  },
+  {
+    "address": 18004,
+    "name": "FUN_ram_00004654",
+    "bytes": 74
+  },
+  {
+    "address": 18080,
+    "name": "FUN_ram_000046a0",
+    "bytes": 18
+  },
+  {
+    "address": 18100,
+    "name": "FUN_ram_000046b4",
+    "bytes": 30
+  },
+  {
+    "address": 18132,
+    "name": "FUN_ram_000046d4",
+    "bytes": 18
+  },
+  {
+    "address": 18172,
+    "name": "FUN_ram_000046fc",
+    "bytes": 18
+  },
+  {
+    "address": 18208,
+    "name": "FUN_ram_00004720",
+    "bytes": 14
+  },
+  {
+    "address": 18244,
+    "name": "FUN_ram_00004744",
+    "bytes": 34
+  },
+  {
+    "address": 18280,
+    "name": "FUN_ram_00004768",
+    "bytes": 34
+  },
+  {
+    "address": 18316,
+    "name": "FUN_ram_0000478c",
+    "bytes": 24
+  },
+  {
+    "address": 18340,
+    "name": "FUN_ram_000047a4",
+    "bytes": 18
+  },
+  {
+    "address": 18360,
+    "name": "timer_queue_dispatch",
+    "bytes": 156
+  },
+  {
+    "address": 18516,
+    "name": "FUN_ram_00004854",
+    "bytes": 396
+  },
+  {
+    "address": 18912,
+    "name": "FUN_ram_000049e0",
+    "bytes": 182
+  },
+  {
+    "address": 19096,
+    "name": "FUN_ram_00004a98",
+    "bytes": 20
+  },
+  {
+    "address": 19116,
+    "name": "FUN_ram_00004aac",
+    "bytes": 164
+  },
+  {
+    "address": 19280,
+    "name": "FUN_ram_00004b50",
+    "bytes": 36
+  },
+  {
+    "address": 19316,
+    "name": "FUN_ram_00004b74",
+    "bytes": 104
+  },
+  {
+    "address": 19444,
+    "name": "FUN_ram_00004bf4",
+    "bytes": 26
+  },
+  {
+    "address": 19472,
+    "name": "FUN_ram_00004c10",
+    "bytes": 56
+  },
+  {
+    "address": 19528,
+    "name": "FUN_ram_00004c48",
+    "bytes": 130
+  },
+  {
+    "address": 19660,
+    "name": "FUN_ram_00004ccc",
+    "bytes": 116
+  },
+  {
+    "address": 19776,
+    "name": "FUN_ram_00004d40",
+    "bytes": 98
+  },
+  {
+    "address": 19876,
+    "name": "descriptor_handler_candidate_4da4",
+    "bytes": 82
+  },
+  {
+    "address": 19960,
+    "name": "FUN_ram_00004df8",
+    "bytes": 92
+  },
+  {
+    "address": 20052,
+    "name": "FUN_ram_00004e54",
+    "bytes": 52
+  },
+  {
+    "address": 20104,
+    "name": "FUN_ram_00004e88",
+    "bytes": 34
+  },
+  {
+    "address": 20140,
+    "name": "FUN_ram_00004eac",
+    "bytes": 94
+  },
+  {
+    "address": 20236,
+    "name": "FUN_ram_00004f0c",
+    "bytes": 30
+  },
+  {
+    "address": 20268,
+    "name": "FUN_ram_00004f2c",
+    "bytes": 18
+  },
+  {
+    "address": 20288,
+    "name": "FUN_ram_00004f40",
+    "bytes": 18
+  },
+  {
+    "address": 20308,
+    "name": "FUN_ram_00004f54",
+    "bytes": 24
+  },
+  {
+    "address": 20360,
+    "name": "FUN_ram_00004f88",
+    "bytes": 14
+  },
+  {
+    "address": 20400,
+    "name": "FUN_ram_00004fb0",
+    "bytes": 46
+  },
+  {
+    "address": 20448,
+    "name": "prochot_holdoff_hw_action_candidate",
+    "bytes": 48
+  },
+  {
+    "address": 20496,
+    "name": "FUN_ram_00005010",
+    "bytes": 46
+  },
+  {
+    "address": 20544,
+    "name": "FUN_ram_00005040",
+    "bytes": 32
+  },
+  {
+    "address": 20576,
+    "name": "power_related_5060",
+    "bytes": 28
+  },
+  {
+    "address": 20616,
+    "name": "FUN_ram_00005088",
+    "bytes": 88
+  },
+  {
+    "address": 20704,
+    "name": "FUN_ram_000050e0",
+    "bytes": 38
+  },
+  {
+    "address": 20744,
+    "name": "FUN_ram_00005108",
+    "bytes": 16
+  },
+  {
+    "address": 20760,
+    "name": "FUN_ram_00005118",
+    "bytes": 24
+  },
+  {
+    "address": 20784,
+    "name": "FUN_ram_00005130",
+    "bytes": 80
+  },
+  {
+    "address": 20864,
+    "name": "timer_find_id",
+    "bytes": 38
+  },
+  {
+    "address": 20904,
+    "name": "FUN_ram_000051a8",
+    "bytes": 84
+  },
+  {
+    "address": 20988,
+    "name": "FUN_ram_000051fc",
+    "bytes": 126
+  },
+  {
+    "address": 21116,
+    "name": "FUN_ram_0000527c",
+    "bytes": 108
+  },
+  {
+    "address": 21224,
+    "name": "FUN_ram_000052e8",
+    "bytes": 100
+  },
+  {
+    "address": 21330,
+    "name": "FUN_ram_00005352",
+    "bytes": 88
+  },
+  {
+    "address": 21420,
+    "name": "FUN_ram_000053ac",
+    "bytes": 26
+  },
+  {
+    "address": 21448,
+    "name": "FUN_ram_000053c8",
+    "bytes": 82
+  },
+  {
+    "address": 21532,
+    "name": "FUN_ram_0000541c",
+    "bytes": 52
+  },
+  {
+    "address": 21588,
+    "name": "FUN_ram_00005454",
+    "bytes": 44
+  },
+  {
+    "address": 21632,
+    "name": "FUN_ram_00005480",
+    "bytes": 30
+  },
+  {
+    "address": 21664,
+    "name": "FUN_ram_000054a0",
+    "bytes": 62
+  },
+  {
+    "address": 21728,
+    "name": "FUN_ram_000054e0",
+    "bytes": 104
+  },
+  {
+    "address": 21832,
+    "name": "FUN_ram_00005548",
+    "bytes": 76
+  },
+  {
+    "address": 21908,
+    "name": "classify_adapter_wattage",
+    "bytes": 32
+  },
+  {
+    "address": 21940,
+    "name": "FUN_ram_000055b4",
+    "bytes": 104
+  },
+  {
+    "address": 22044,
+    "name": "FUN_ram_0000561c",
+    "bytes": 18
+  },
+  {
+    "address": 22064,
+    "name": "FUN_ram_00005630",
+    "bytes": 34
+  },
+  {
+    "address": 22100,
+    "name": "classify_secondary_power_key",
+    "bytes": 32
+  },
+  {
+    "address": 22132,
+    "name": "FUN_ram_00005674",
+    "bytes": 22
+  },
+  {
+    "address": 22156,
+    "name": "FUN_ram_0000568c",
+    "bytes": 24
+  },
+  {
+    "address": 22180,
+    "name": "FUN_ram_000056a4",
+    "bytes": 80
+  },
+  {
+    "address": 22260,
+    "name": "thermal_option_a",
+    "bytes": 30
+  },
+  {
+    "address": 22292,
+    "name": "thermal_option_b",
+    "bytes": 30
+  },
+  {
+    "address": 22324,
+    "name": "FUN_ram_00005734",
+    "bytes": 24
+  },
+  {
+    "address": 22348,
+    "name": "thermal_options_pair",
+    "bytes": 124
+  },
+  {
+    "address": 22472,
+    "name": "select_cpu_power_policy_row",
+    "bytes": 188
+  },
+  {
+    "address": 22700,
+    "name": "FUN_ram_000058ac",
+    "bytes": 36
+  },
+  {
+    "address": 22736,
+    "name": "FUN_ram_000058d0",
+    "bytes": 44
+  },
+  {
+    "address": 22780,
+    "name": "FUN_ram_000058fc",
+    "bytes": 84
+  },
+  {
+    "address": 22864,
+    "name": "FUN_ram_00005950",
+    "bytes": 84
+  },
+  {
+    "address": 22948,
+    "name": "FUN_ram_000059a4",
+    "bytes": 28
+  },
+  {
+    "address": 22976,
+    "name": "FUN_ram_000059c0",
+    "bytes": 76
+  },
+  {
+    "address": 23052,
+    "name": "FUN_ram_00005a0c",
+    "bytes": 84
+  },
+  {
+    "address": 23136,
+    "name": "FUN_ram_00005a60",
+    "bytes": 98
+  },
+  {
+    "address": 23236,
+    "name": "FUN_ram_00005ac4",
+    "bytes": 4
+  },
+  {
+    "address": 23280,
+    "name": "FUN_ram_00005af0",
+    "bytes": 102
+  },
+  {
+    "address": 23384,
+    "name": "FUN_ram_00005b58",
+    "bytes": 1012
+  },
+  {
+    "address": 24396,
+    "name": "FUN_ram_00005f4c",
+    "bytes": 260
+  },
+  {
+    "address": 24656,
+    "name": "FUN_ram_00006050",
+    "bytes": 14
+  },
+  {
+    "address": 24672,
+    "name": "FUN_ram_00006060",
+    "bytes": 58
+  },
+  {
+    "address": 24732,
+    "name": "FUN_ram_0000609c",
+    "bytes": 504
+  },
+  {
+    "address": 25236,
+    "name": "FUN_ram_00006294",
+    "bytes": 128
+  },
+  {
+    "address": 25376,
+    "name": "FUN_ram_00006320",
+    "bytes": 166
+  },
+  {
+    "address": 25544,
+    "name": "FUN_ram_000063c8",
+    "bytes": 232
+  },
+  {
+    "address": 25776,
+    "name": "FUN_ram_000064b0",
+    "bytes": 116
+  },
+  {
+    "address": 25892,
+    "name": "FUN_ram_00006524",
+    "bytes": 26
+  },
+  {
+    "address": 25920,
+    "name": "FUN_ram_00006540",
+    "bytes": 74
+  },
+  {
+    "address": 25996,
+    "name": "FUN_ram_0000658c",
+    "bytes": 428
+  },
+  {
+    "address": 26424,
+    "name": "FUN_ram_00006738",
+    "bytes": 96
+  },
+  {
+    "address": 26520,
+    "name": "FUN_ram_00006798",
+    "bytes": 32
+  },
+  {
+    "address": 26552,
+    "name": "FUN_ram_000067b8",
+    "bytes": 158
+  },
+  {
+    "address": 26712,
+    "name": "FUN_ram_00006858",
+    "bytes": 54
+  },
+  {
+    "address": 26768,
+    "name": "FUN_ram_00006890",
+    "bytes": 114
+  },
+  {
+    "address": 26884,
+    "name": "FUN_ram_00006904",
+    "bytes": 106
+  },
+  {
+    "address": 26992,
+    "name": "FUN_ram_00006970",
+    "bytes": 14
+  },
+  {
+    "address": 27008,
+    "name": "FUN_ram_00006980",
+    "bytes": 4
+  },
+  {
+    "address": 27012,
+    "name": "FUN_ram_00006984",
+    "bytes": 24
+  },
+  {
+    "address": 27036,
+    "name": "FUN_ram_0000699c",
+    "bytes": 198
+  },
+  {
+    "address": 27236,
+    "name": "FUN_ram_00006a64",
+    "bytes": 100
+  },
+  {
+    "address": 27336,
+    "name": "FUN_ram_00006ac8",
+    "bytes": 14
+  },
+  {
+    "address": 27352,
+    "name": "FUN_ram_00006ad8",
+    "bytes": 26
+  },
+  {
+    "address": 27380,
+    "name": "FUN_ram_00006af4",
+    "bytes": 28
+  },
+  {
+    "address": 27408,
+    "name": "FUN_ram_00006b10",
+    "bytes": 42
+  },
+  {
+    "address": 27452,
+    "name": "FUN_ram_00006b3c",
+    "bytes": 22
+  },
+  {
+    "address": 27476,
+    "name": "FUN_ram_00006b54",
+    "bytes": 234
+  },
+  {
+    "address": 27712,
+    "name": "FUN_ram_00006c40",
+    "bytes": 132
+  },
+  {
+    "address": 27844,
+    "name": "FUN_ram_00006cc4",
+    "bytes": 56
+  },
+  {
+    "address": 27900,
+    "name": "FUN_ram_00006cfc",
+    "bytes": 38
+  },
+  {
+    "address": 27940,
+    "name": "FUN_ram_00006d24",
+    "bytes": 142
+  },
+  {
+    "address": 28084,
+    "name": "FUN_ram_00006db4",
+    "bytes": 48
+  },
+  {
+    "address": 28132,
+    "name": "FUN_ram_00006de4",
+    "bytes": 128
+  },
+  {
+    "address": 28264,
+    "name": "FUN_ram_00006e68",
+    "bytes": 42
+  },
+  {
+    "address": 29184,
+    "name": "FUN_ram_00007200",
+    "bytes": 60
+  },
+  {
+    "address": 29244,
+    "name": "FUN_ram_0000723c",
+    "bytes": 118
+  },
+  {
+    "address": 29364,
+    "name": "FUN_ram_000072b4",
+    "bytes": 32
+  },
+  {
+    "address": 29396,
+    "name": "FUN_ram_000072d4",
+    "bytes": 22
+  },
+  {
+    "address": 29420,
+    "name": "FUN_ram_000072ec",
+    "bytes": 24
+  },
+  {
+    "address": 29444,
+    "name": "FUN_ram_00007304",
+    "bytes": 14
+  },
+  {
+    "address": 29460,
+    "name": "FUN_ram_00007314",
+    "bytes": 26
+  },
+  {
+    "address": 29488,
+    "name": "table_21790_callback_candidate",
+    "bytes": 90
+  },
+  {
+    "address": 30244,
+    "name": "FUN_ram_00007624",
+    "bytes": 54
+  },
+  {
+    "address": 30484,
+    "name": "FUN_ram_00007714",
+    "bytes": 58
+  },
+  {
+    "address": 30596,
+    "name": "FUN_ram_00007784",
+    "bytes": 58
+  },
+  {
+    "address": 30908,
+    "name": "mailbox_group_078bc",
+    "bytes": 78
+  },
+  {
+    "address": 30988,
+    "name": "FUN_ram_0000790c",
+    "bytes": 126
+  },
+  {
+    "address": 31116,
+    "name": "FUN_ram_0000798c",
+    "bytes": 44
+  },
+  {
+    "address": 31168,
+    "name": "mailbox_group_079c0",
+    "bytes": 92
+  },
+  {
+    "address": 31260,
+    "name": "FUN_ram_00007a1c",
+    "bytes": 42
+  },
+  {
+    "address": 31304,
+    "name": "FUN_ram_00007a48",
+    "bytes": 76
+  },
+  {
+    "address": 31380,
+    "name": "FUN_ram_00007a94",
+    "bytes": 70
+  },
+  {
+    "address": 31452,
+    "name": "FUN_ram_00007adc",
+    "bytes": 76
+  },
+  {
+    "address": 31812,
+    "name": "FUN_ram_00007c44",
+    "bytes": 136
+  },
+  {
+    "address": 31948,
+    "name": "mailbox_group_07ccc",
+    "bytes": 300
+  },
+  {
+    "address": 32308,
+    "name": "FUN_ram_00007e34",
+    "bytes": 42
+  },
+  {
+    "address": 32352,
+    "name": "mailbox_group_07e60",
+    "bytes": 52
+  },
+  {
+    "address": 32404,
+    "name": "FUN_ram_00007e94",
+    "bytes": 38
+  },
+  {
+    "address": 32444,
+    "name": "FUN_ram_00007ebc",
+    "bytes": 24
+  },
+  {
+    "address": 32468,
+    "name": "mailbox_group_07ed4",
+    "bytes": 26
+  },
+  {
+    "address": 32496,
+    "name": "mailbox_group_07ef0",
+    "bytes": 28
+  },
+  {
+    "address": 32524,
+    "name": "mailbox_group_07f0c",
+    "bytes": 34
+  },
+  {
+    "address": 32956,
+    "name": "mailbox_group_080bc",
+    "bytes": 130
+  },
+  {
+    "address": 33096,
+    "name": "FUN_ram_00008148",
+    "bytes": 50
+  },
+  {
+    "address": 33148,
+    "name": "mailbox_group_0817c",
+    "bytes": 94
+  },
+  {
+    "address": 33292,
+    "name": "mailbox_group_0820c",
+    "bytes": 28
+  },
+  {
+    "address": 33328,
+    "name": "FUN_ram_00008230",
+    "bytes": 60
+  },
+  {
+    "address": 33388,
+    "name": "FUN_ram_0000826c",
+    "bytes": 56
+  },
+  {
+    "address": 33444,
+    "name": "FUN_ram_000082a4",
+    "bytes": 56
+  },
+  {
+    "address": 33508,
+    "name": "FUN_ram_000082e4",
+    "bytes": 16
+  },
+  {
+    "address": 33524,
+    "name": "mailbox_group_082f4",
+    "bytes": 290
+  },
+  {
+    "address": 33816,
+    "name": "mailbox_group_08418",
+    "bytes": 28
+  },
+  {
+    "address": 33844,
+    "name": "mailbox_group_08434",
+    "bytes": 174
+  },
+  {
+    "address": 34184,
+    "name": "FUN_ram_00008588",
+    "bytes": 14
+  },
+  {
+    "address": 34200,
+    "name": "FUN_ram_00008598",
+    "bytes": 26
+  },
+  {
+    "address": 34228,
+    "name": "mailbox_group_085b4",
+    "bytes": 188
+  },
+  {
+    "address": 34416,
+    "name": "FUN_ram_00008670",
+    "bytes": 34
+  },
+  {
+    "address": 34452,
+    "name": "FUN_ram_00008694",
+    "bytes": 22
+  },
+  {
+    "address": 34476,
+    "name": "mailbox_group_086ac",
+    "bytes": 150
+  },
+  {
+    "address": 34628,
+    "name": "FUN_ram_00008744",
+    "bytes": 28
+  },
+  {
+    "address": 34656,
+    "name": "FUN_ram_00008760",
+    "bytes": 24
+  },
+  {
+    "address": 34688,
+    "name": "mailbox_group_08780",
+    "bytes": 62
+  },
+  {
+    "address": 34808,
+    "name": "FUN_ram_000087f8",
+    "bytes": 26
+  },
+  {
+    "address": 34836,
+    "name": "FUN_ram_00008814",
+    "bytes": 30
+  },
+  {
+    "address": 34868,
+    "name": "FUN_ram_00008834",
+    "bytes": 40
+  },
+  {
+    "address": 34908,
+    "name": "FUN_ram_0000885c",
+    "bytes": 156
+  },
+  {
+    "address": 35072,
+    "name": "mailbox_group_08900",
+    "bytes": 214
+  },
+  {
+    "address": 35288,
+    "name": "FUN_ram_000089d8",
+    "bytes": 58
+  },
+  {
+    "address": 35404,
+    "name": "FUN_ram_00008a4c",
+    "bytes": 14
+  },
+  {
+    "address": 35420,
+    "name": "FUN_ram_00008a5c",
+    "bytes": 64
+  },
+  {
+    "address": 35504,
+    "name": "FUN_ram_00008ab0",
+    "bytes": 60
+  },
+  {
+    "address": 35676,
+    "name": "mailbox_group_08b5c",
+    "bytes": 174
+  },
+  {
+    "address": 35852,
+    "name": "FUN_ram_00008c0c",
+    "bytes": 60
+  },
+  {
+    "address": 35912,
+    "name": "FUN_ram_00008c48",
+    "bytes": 130
+  },
+  {
+    "address": 36044,
+    "name": "FUN_ram_00008ccc",
+    "bytes": 64
+  },
+  {
+    "address": 36152,
+    "name": "FUN_ram_00008d38",
+    "bytes": 88
+  },
+  {
+    "address": 36240,
+    "name": "FUN_ram_00008d90",
+    "bytes": 38
+  },
+  {
+    "address": 36280,
+    "name": "mailbox_group_08db8",
+    "bytes": 148
+  },
+  {
+    "address": 36512,
+    "name": "FUN_ram_00008ea0",
+    "bytes": 46
+  },
+  {
+    "address": 36584,
+    "name": "FUN_ram_00008ee8",
+    "bytes": 28
+  },
+  {
+    "address": 36612,
+    "name": "mailbox_group_08f04",
+    "bytes": 342
+  },
+  {
+    "address": 37068,
+    "name": "mailbox_group_090cc",
+    "bytes": 186
+  },
+  {
+    "address": 37256,
+    "name": "FUN_ram_00009188",
+    "bytes": 40
+  },
+  {
+    "address": 37296,
+    "name": "FUN_ram_000091b0",
+    "bytes": 90
+  },
+  {
+    "address": 37388,
+    "name": "FUN_ram_0000920c",
+    "bytes": 14
+  },
+  {
+    "address": 37404,
+    "name": "mailbox_group_0921c",
+    "bytes": 60
+  },
+  {
+    "address": 37472,
+    "name": "mailbox_group_09260",
+    "bytes": 70
+  },
+  {
+    "address": 37544,
+    "name": "FUN_ram_000092a8",
+    "bytes": 52
+  },
+  {
+    "address": 37596,
+    "name": "FUN_ram_000092dc",
+    "bytes": 26
+  },
+  {
+    "address": 37624,
+    "name": "FUN_ram_000092f8",
+    "bytes": 26
+  },
+  {
+    "address": 37652,
+    "name": "FUN_ram_00009314",
+    "bytes": 28
+  },
+  {
+    "address": 37680,
+    "name": "FUN_ram_00009330",
+    "bytes": 42
+  },
+  {
+    "address": 37724,
+    "name": "FUN_ram_0000935c",
+    "bytes": 100
+  },
+  {
+    "address": 37824,
+    "name": "table_21618_callback_candidate",
+    "bytes": 606
+  },
+  {
+    "address": 38432,
+    "name": "mailbox_group_09620",
+    "bytes": 114
+  },
+  {
+    "address": 38548,
+    "name": "FUN_ram_00009694",
+    "bytes": 12
+  },
+  {
+    "address": 38560,
+    "name": "FUN_ram_000096a0",
+    "bytes": 12
+  },
+  {
+    "address": 38572,
+    "name": "FUN_ram_000096ac",
+    "bytes": 12
+  },
+  {
+    "address": 38584,
+    "name": "FUN_ram_000096b8",
+    "bytes": 12
+  },
+  {
+    "address": 38596,
+    "name": "FUN_ram_000096c4",
+    "bytes": 56
+  },
+  {
+    "address": 38652,
+    "name": "FUN_ram_000096fc",
+    "bytes": 40
+  },
+  {
+    "address": 38692,
+    "name": "FUN_ram_00009724",
+    "bytes": 102
+  },
+  {
+    "address": 38796,
+    "name": "mailbox_group_0978c",
+    "bytes": 36
+  },
+  {
+    "address": 38844,
+    "name": "FUN_ram_000097bc",
+    "bytes": 16
+  },
+  {
+    "address": 38860,
+    "name": "mailbox_group_097cc",
+    "bytes": 86
+  },
+  {
+    "address": 38948,
+    "name": "FUN_ram_00009824",
+    "bytes": 44
+  },
+  {
+    "address": 38992,
+    "name": "FUN_ram_00009850",
+    "bytes": 26
+  },
+  {
+    "address": 39020,
+    "name": "FUN_ram_0000986c",
+    "bytes": 18
+  },
+  {
+    "address": 39040,
+    "name": "FUN_ram_00009880",
+    "bytes": 28
+  },
+  {
+    "address": 39108,
+    "name": "FUN_ram_000098c4",
+    "bytes": 190
+  },
+  {
+    "address": 39300,
+    "name": "FUN_ram_00009984",
+    "bytes": 144
+  },
+  {
+    "address": 39444,
+    "name": "mailbox_group_09a14",
+    "bytes": 34
+  },
+  {
+    "address": 39480,
+    "name": "mailbox_group_09a38",
+    "bytes": 158
+  },
+  {
+    "address": 39640,
+    "name": "FUN_ram_00009ad8",
+    "bytes": 82
+  },
+  {
+    "address": 39724,
+    "name": "FUN_ram_00009b2c",
+    "bytes": 200
+  },
+  {
+    "address": 39924,
+    "name": "FUN_ram_00009bf4",
+    "bytes": 24
+  },
+  {
+    "address": 39948,
+    "name": "mailbox_group_09c0c",
+    "bytes": 300
+  },
+  {
+    "address": 40248,
+    "name": "FUN_ram_00009d38",
+    "bytes": 56
+  },
+  {
+    "address": 40304,
+    "name": "mailbox_group_09d70",
+    "bytes": 60
+  },
+  {
+    "address": 40364,
+    "name": "table_21920_callback_candidate",
+    "bytes": 352
+  },
+  {
+    "address": 40732,
+    "name": "mailbox_group_09f1c",
+    "bytes": 62
+  },
+  {
+    "address": 40796,
+    "name": "mailbox_group_09f5c",
+    "bytes": 12
+  },
+  {
+    "address": 40848,
+    "name": "FUN_ram_00009f90",
+    "bytes": 64
+  },
+  {
+    "address": 40912,
+    "name": "FUN_ram_00009fd0",
+    "bytes": 12
+  },
+  {
+    "address": 40924,
+    "name": "FUN_ram_00009fdc",
+    "bytes": 12
+  },
+  {
+    "address": 40936,
+    "name": "FUN_ram_00009fe8",
+    "bytes": 12
+  },
+  {
+    "address": 40948,
+    "name": "mailbox_group_09ff4",
+    "bytes": 74
+  },
+  {
+    "address": 41136,
+    "name": "FUN_ram_0000a0b0",
+    "bytes": 60
+  },
+  {
+    "address": 41196,
+    "name": "FUN_ram_0000a0ec",
+    "bytes": 76
+  },
+  {
+    "address": 41272,
+    "name": "FUN_ram_0000a138",
+    "bytes": 108
+  },
+  {
+    "address": 41380,
+    "name": "FUN_ram_0000a1a4",
+    "bytes": 12
+  },
+  {
+    "address": 41392,
+    "name": "FUN_ram_0000a1b0",
+    "bytes": 26
+  },
+  {
+    "address": 41420,
+    "name": "FUN_ram_0000a1cc",
+    "bytes": 26
+  },
+  {
+    "address": 41448,
+    "name": "mailbox_group_0a1e8",
+    "bytes": 68
+  },
+  {
+    "address": 41516,
+    "name": "FUN_ram_0000a22c",
+    "bytes": 36
+  },
+  {
+    "address": 41552,
+    "name": "FUN_ram_0000a250",
+    "bytes": 12
+  },
+  {
+    "address": 41564,
+    "name": "FUN_ram_0000a25c",
+    "bytes": 12
+  },
+  {
+    "address": 41576,
+    "name": "FUN_ram_0000a268",
+    "bytes": 12
+  },
+  {
+    "address": 41588,
+    "name": "mailbox_group_0a274",
+    "bytes": 70
+  },
+  {
+    "address": 41660,
+    "name": "FUN_ram_0000a2bc",
+    "bytes": 18
+  },
+  {
+    "address": 41680,
+    "name": "FUN_ram_0000a2d0",
+    "bytes": 44
+  },
+  {
+    "address": 41724,
+    "name": "FUN_ram_0000a2fc",
+    "bytes": 44
+  },
+  {
+    "address": 41768,
+    "name": "mailbox_group_0a328",
+    "bytes": 58
+  },
+  {
+    "address": 41828,
+    "name": "mailbox_group_0a364",
+    "bytes": 70
+  },
+  {
+    "address": 41900,
+    "name": "FUN_ram_0000a3ac",
+    "bytes": 42
+  },
+  {
+    "address": 41944,
+    "name": "FUN_ram_0000a3d8",
+    "bytes": 82
+  },
+  {
+    "address": 42028,
+    "name": "FUN_ram_0000a42c",
+    "bytes": 32
+  },
+  {
+    "address": 42112,
+    "name": "FUN_ram_0000a480",
+    "bytes": 28
+  },
+  {
+    "address": 42140,
+    "name": "FUN_ram_0000a49c",
+    "bytes": 76
+  },
+  {
+    "address": 42216,
+    "name": "FUN_ram_0000a4e8",
+    "bytes": 58
+  },
+  {
+    "address": 42276,
+    "name": "FUN_ram_0000a524",
+    "bytes": 60
+  },
+  {
+    "address": 42336,
+    "name": "FUN_ram_0000a560",
+    "bytes": 22
+  },
+  {
+    "address": 42360,
+    "name": "FUN_ram_0000a578",
+    "bytes": 108
+  },
+  {
+    "address": 42468,
+    "name": "FUN_ram_0000a5e4",
+    "bytes": 202
+  },
+  {
+    "address": 42672,
+    "name": "timer_queue_init",
+    "bytes": 86
+  },
+  {
+    "address": 42760,
+    "name": "install_cpu_power_policy_row",
+    "bytes": 38
+  },
+  {
+    "address": 42800,
+    "name": "FUN_ram_0000a730",
+    "bytes": 30
+  },
+  {
+    "address": 42832,
+    "name": "FUN_ram_0000a750",
+    "bytes": 46
+  },
+  {
+    "address": 42912,
+    "name": "timer_is_pending",
+    "bytes": 26
+  },
+  {
+    "address": 42940,
+    "name": "FUN_ram_0000a7bc",
+    "bytes": 22
+  },
+  {
+    "address": 42964,
+    "name": "FUN_ram_0000a7d4",
+    "bytes": 62
+  },
+  {
+    "address": 43028,
+    "name": "FUN_ram_0000a814",
+    "bytes": 44
+  },
+  {
+    "address": 43072,
+    "name": "FUN_ram_0000a840",
+    "bytes": 92
+  },
+  {
+    "address": 43164,
+    "name": "FUN_ram_0000a89c",
+    "bytes": 138
+  },
+  {
+    "address": 43304,
+    "name": "FUN_ram_0000a928",
+    "bytes": 44
+  },
+  {
+    "address": 43348,
+    "name": "FUN_ram_0000a954",
+    "bytes": 54
+  },
+  {
+    "address": 43404,
+    "name": "FUN_ram_0000a98c",
+    "bytes": 68
+  },
+  {
+    "address": 43472,
+    "name": "FUN_ram_0000a9d0",
+    "bytes": 62
+  },
+  {
+    "address": 43536,
+    "name": "FUN_ram_0000aa10",
+    "bytes": 34
+  },
+  {
+    "address": 43572,
+    "name": "FUN_ram_0000aa34",
+    "bytes": 100
+  },
+  {
+    "address": 43932,
+    "name": "FUN_ram_0000ab9c",
+    "bytes": 206
+  },
+  {
+    "address": 44152,
+    "name": "FUN_ram_0000ac78",
+    "bytes": 110
+  },
+  {
+    "address": 44264,
+    "name": "FUN_ram_0000ace8",
+    "bytes": 94
+  },
+  {
+    "address": 44360,
+    "name": "FUN_ram_0000ad48",
+    "bytes": 74
+  },
+  {
+    "address": 44436,
+    "name": "FUN_ram_0000ad94",
+    "bytes": 40
+  },
+  {
+    "address": 44476,
+    "name": "FUN_ram_0000adbc",
+    "bytes": 64
+  },
+  {
+    "address": 44540,
+    "name": "FUN_ram_0000adfc",
+    "bytes": 72
+  },
+  {
+    "address": 44612,
+    "name": "FUN_ram_0000ae44",
+    "bytes": 44
+  },
+  {
+    "address": 44656,
+    "name": "FUN_ram_0000ae70",
+    "bytes": 14
+  },
+  {
+    "address": 44672,
+    "name": "FUN_ram_0000ae80",
+    "bytes": 14
+  },
+  {
+    "address": 44688,
+    "name": "FUN_ram_0000ae90",
+    "bytes": 54
+  },
+  {
+    "address": 44744,
+    "name": "mailbox_group_0aec8",
+    "bytes": 468
+  },
+  {
+    "address": 45212,
+    "name": "FUN_ram_0000b09c",
+    "bytes": 44
+  },
+  {
+    "address": 45288,
+    "name": "FUN_ram_0000b0e8",
+    "bytes": 38
+  },
+  {
+    "address": 45328,
+    "name": "descriptor_handler_candidate_b110",
+    "bytes": 30
+  },
+  {
+    "address": 45360,
+    "name": "FUN_ram_0000b130",
+    "bytes": 12
+  },
+  {
+    "address": 45372,
+    "name": "FUN_ram_0000b13c",
+    "bytes": 14
+  },
+  {
+    "address": 45388,
+    "name": "FUN_ram_0000b14c",
+    "bytes": 14
+  },
+  {
+    "address": 45404,
+    "name": "FUN_ram_0000b15c",
+    "bytes": 60
+  },
+  {
+    "address": 45464,
+    "name": "FUN_ram_0000b198",
+    "bytes": 34
+  },
+  {
+    "address": 45500,
+    "name": "FUN_ram_0000b1bc",
+    "bytes": 28
+  },
+  {
+    "address": 46152,
+    "name": "FUN_ram_0000b448",
+    "bytes": 146
+  },
+  {
+    "address": 46332,
+    "name": "FUN_ram_0000b4fc",
+    "bytes": 144
+  },
+  {
+    "address": 46476,
+    "name": "FUN_ram_0000b58c",
+    "bytes": 62
+  },
+  {
+    "address": 46540,
+    "name": "FUN_ram_0000b5cc",
+    "bytes": 146
+  },
+  {
+    "address": 46688,
+    "name": "FUN_ram_0000b660",
+    "bytes": 72
+  },
+  {
+    "address": 46760,
+    "name": "FUN_ram_0000b6a8",
+    "bytes": 48
+  },
+  {
+    "address": 46808,
+    "name": "FUN_ram_0000b6d8",
+    "bytes": 122
+  },
+  {
+    "address": 46932,
+    "name": "FUN_ram_0000b754",
+    "bytes": 158
+  },
+  {
+    "address": 47092,
+    "name": "FUN_ram_0000b7f4",
+    "bytes": 46
+  },
+  {
+    "address": 47140,
+    "name": "FUN_ram_0000b824",
+    "bytes": 134
+  },
+  {
+    "address": 47276,
+    "name": "FUN_ram_0000b8ac",
+    "bytes": 170
+  },
+  {
+    "address": 47448,
+    "name": "FUN_ram_0000b958",
+    "bytes": 54
+  },
+  {
+    "address": 47504,
+    "name": "FUN_ram_0000b990",
+    "bytes": 94
+  },
+  {
+    "address": 47600,
+    "name": "FUN_ram_0000b9f0",
+    "bytes": 128
+  },
+  {
+    "address": 47728,
+    "name": "FUN_ram_0000ba70",
+    "bytes": 22
+  },
+  {
+    "address": 47848,
+    "name": "FUN_ram_0000bae8",
+    "bytes": 98
+  },
+  {
+    "address": 48712,
+    "name": "FUN_ram_0000be48",
+    "bytes": 44
+  },
+  {
+    "address": 48756,
+    "name": "FUN_ram_0000be74",
+    "bytes": 206
+  },
+  {
+    "address": 48964,
+    "name": "FUN_ram_0000bf44",
+    "bytes": 442
+  },
+  {
+    "address": 49408,
+    "name": "FUN_ram_0000c100",
+    "bytes": 326
+  },
+  {
+    "address": 49736,
+    "name": "FUN_ram_0000c248",
+    "bytes": 1412
+  },
+  {
+    "address": 51320,
+    "name": "FUN_ram_0000c878",
+    "bytes": 86
+  },
+  {
+    "address": 51408,
+    "name": "FUN_ram_0000c8d0",
+    "bytes": 32
+  },
+  {
+    "address": 51440,
+    "name": "FUN_ram_0000c8f0",
+    "bytes": 140
+  },
+  {
+    "address": 51580,
+    "name": "FUN_ram_0000c97c",
+    "bytes": 36
+  },
+  {
+    "address": 51616,
+    "name": "FUN_ram_0000c9a0",
+    "bytes": 80
+  },
+  {
+    "address": 51696,
+    "name": "FUN_ram_0000c9f0",
+    "bytes": 44
+  },
+  {
+    "address": 51740,
+    "name": "FUN_ram_0000ca1c",
+    "bytes": 42
+  },
+  {
+    "address": 51788,
+    "name": "FUN_ram_0000ca4c",
+    "bytes": 38
+  },
+  {
+    "address": 51828,
+    "name": "FUN_ram_0000ca74",
+    "bytes": 132
+  },
+  {
+    "address": 51960,
+    "name": "peci_read_package_config",
+    "bytes": 204
+  },
+  {
+    "address": 52164,
+    "name": "peci_write_package_config",
+    "bytes": 214
+  },
+  {
+    "address": 52380,
+    "name": "FUN_ram_0000cc9c",
+    "bytes": 80
+  },
+  {
+    "address": 52460,
+    "name": "peci_transfer_verified",
+    "bytes": 290
+  },
+  {
+    "address": 52752,
+    "name": "FUN_ram_0000ce10",
+    "bytes": 42
+  },
+  {
+    "address": 52796,
+    "name": "FUN_ram_0000ce3c",
+    "bytes": 32
+  },
+  {
+    "address": 52828,
+    "name": "FUN_ram_0000ce5c",
+    "bytes": 24
+  },
+  {
+    "address": 52852,
+    "name": "FUN_ram_0000ce74",
+    "bytes": 68
+  },
+  {
+    "address": 52920,
+    "name": "FUN_ram_0000ceb8",
+    "bytes": 284
+  },
+  {
+    "address": 53204,
+    "name": "FUN_ram_0000cfd4",
+    "bytes": 154
+  },
+  {
+    "address": 53360,
+    "name": "FUN_ram_0000d070",
+    "bytes": 68
+  },
+  {
+    "address": 53428,
+    "name": "FUN_ram_0000d0b4",
+    "bytes": 70
+  },
+  {
+    "address": 53552,
+    "name": "FUN_ram_0000d130",
+    "bytes": 58
+  },
+  {
+    "address": 53612,
+    "name": "FUN_ram_0000d16c",
+    "bytes": 182
+  },
+  {
+    "address": 53796,
+    "name": "FUN_ram_0000d224",
+    "bytes": 16
+  },
+  {
+    "address": 53812,
+    "name": "FUN_ram_0000d234",
+    "bytes": 26
+  },
+  {
+    "address": 53840,
+    "name": "FUN_ram_0000d250",
+    "bytes": 26
+  },
+  {
+    "address": 53868,
+    "name": "FUN_ram_0000d26c",
+    "bytes": 48
+  },
+  {
+    "address": 53916,
+    "name": "FUN_ram_0000d29c",
+    "bytes": 34
+  },
+  {
+    "address": 53952,
+    "name": "FUN_ram_0000d2c0",
+    "bytes": 64
+  },
+  {
+    "address": 54016,
+    "name": "FUN_ram_0000d300",
+    "bytes": 22
+  },
+  {
+    "address": 54040,
+    "name": "FUN_ram_0000d318",
+    "bytes": 78
+  },
+  {
+    "address": 54144,
+    "name": "FUN_ram_0000d380",
+    "bytes": 44
+  },
+  {
+    "address": 54188,
+    "name": "FUN_ram_0000d3ac",
+    "bytes": 22
+  },
+  {
+    "address": 54212,
+    "name": "FUN_ram_0000d3c4",
+    "bytes": 96
+  },
+  {
+    "address": 54308,
+    "name": "power_policy_reset_and_fallback",
+    "bytes": 226
+  },
+  {
+    "address": 54536,
+    "name": "mailbox_group_0d508",
+    "bytes": 24
+  },
+  {
+    "address": 54560,
+    "name": "bf_second_callee_d520",
+    "bytes": 14
+  },
+  {
+    "address": 54576,
+    "name": "FUN_ram_0000d530",
+    "bytes": 46
+  },
+  {
+    "address": 54624,
+    "name": "FUN_ram_0000d560",
+    "bytes": 88
+  },
+  {
+    "address": 54712,
+    "name": "FUN_ram_0000d5b8",
+    "bytes": 10
+  },
+  {
+    "address": 54724,
+    "name": "FUN_ram_0000d5c4",
+    "bytes": 28
+  },
+  {
+    "address": 54752,
+    "name": "FUN_ram_0000d5e0",
+    "bytes": 50
+  },
+  {
+    "address": 54980,
+    "name": "FUN_ram_0000d6c4",
+    "bytes": 98
+  },
+  {
+    "address": 55080,
+    "name": "mailbox_group_0d728",
+    "bytes": 146
+  },
+  {
+    "address": 55228,
+    "name": "power_event_derating_and_holdoff",
+    "bytes": 112
+  },
+  {
+    "address": 55340,
+    "name": "FUN_ram_0000d82c",
+    "bytes": 20
+  },
+  {
+    "address": 55360,
+    "name": "FUN_ram_0000d840",
+    "bytes": 36
+  },
+  {
+    "address": 55424,
+    "name": "FUN_ram_0000d880",
+    "bytes": 62
+  },
+  {
+    "address": 55744,
+    "name": "FUN_ram_0000d9c0",
+    "bytes": 126
+  },
+  {
+    "address": 55872,
+    "name": "FUN_ram_0000da40",
+    "bytes": 166
+  },
+  {
+    "address": 56092,
+    "name": "FUN_ram_0000db1c",
+    "bytes": 34
+  },
+  {
+    "address": 56128,
+    "name": "FUN_ram_0000db40",
+    "bytes": 500
+  },
+  {
+    "address": 56628,
+    "name": "FUN_ram_0000dd34",
+    "bytes": 72
+  },
+  {
+    "address": 56700,
+    "name": "FUN_ram_0000dd7c",
+    "bytes": 680
+  },
+  {
+    "address": 57380,
+    "name": "FUN_ram_0000e024",
+    "bytes": 358
+  },
+  {
+    "address": 57740,
+    "name": "bf_second_callee_e18c",
+    "bytes": 34
+  },
+  {
+    "address": 57776,
+    "name": "FUN_ram_0000e1b0",
+    "bytes": 130
+  },
+  {
+    "address": 57908,
+    "name": "FUN_ram_0000e234",
+    "bytes": 64
+  },
+  {
+    "address": 57972,
+    "name": "mailbox_group_0e274",
+    "bytes": 46
+  },
+  {
+    "address": 58020,
+    "name": "apply_cpu_policy_if_ready",
+    "bytes": 30
+  },
+  {
+    "address": 58052,
+    "name": "power_policy_periodic_housekeeping",
+    "bytes": 44
+  },
+  {
+    "address": 58096,
+    "name": "FUN_ram_0000e2f0",
+    "bytes": 134
+  },
+  {
+    "address": 58232,
+    "name": "FUN_ram_0000e378",
+    "bytes": 152
+  },
+  {
+    "address": 58384,
+    "name": "FUN_ram_0000e410",
+    "bytes": 34
+  },
+  {
+    "address": 58420,
+    "name": "FUN_ram_0000e434",
+    "bytes": 34
+  },
+  {
+    "address": 58456,
+    "name": "FUN_ram_0000e458",
+    "bytes": 18
+  },
+  {
+    "address": 58476,
+    "name": "FUN_ram_0000e46c",
+    "bytes": 72
+  },
+  {
+    "address": 58548,
+    "name": "FUN_ram_0000e4b4",
+    "bytes": 106
+  },
+  {
+    "address": 58932,
+    "name": "peci_apply_cpu_power_current_policy",
+    "bytes": 284
+  },
+  {
+    "address": 59216,
+    "name": "FUN_ram_0000e750",
+    "bytes": 110
+  },
+  {
+    "address": 59328,
+    "name": "FUN_ram_0000e7c0",
+    "bytes": 110
+  },
+  {
+    "address": 59440,
+    "name": "FUN_ram_0000e830",
+    "bytes": 46
+  },
+  {
+    "address": 59552,
+    "name": "FUN_ram_0000e8a0",
+    "bytes": 106
+  },
+  {
+    "address": 59660,
+    "name": "FUN_ram_0000e90c",
+    "bytes": 400
+  },
+  {
+    "address": 60060,
+    "name": "FUN_ram_0000ea9c",
+    "bytes": 64
+  },
+  {
+    "address": 60124,
+    "name": "FUN_ram_0000eadc",
+    "bytes": 56
+  },
+  {
+    "address": 60180,
+    "name": "FUN_ram_0000eb14",
+    "bytes": 48
+  },
+  {
+    "address": 60228,
+    "name": "FUN_ram_0000eb44",
+    "bytes": 56
+  },
+  {
+    "address": 60284,
+    "name": "FUN_ram_0000eb7c",
+    "bytes": 92
+  },
+  {
+    "address": 60376,
+    "name": "FUN_ram_0000ebd8",
+    "bytes": 76
+  },
+  {
+    "address": 60452,
+    "name": "FUN_ram_0000ec24",
+    "bytes": 56
+  },
+  {
+    "address": 60508,
+    "name": "FUN_ram_0000ec5c",
+    "bytes": 54
+  },
+  {
+    "address": 60564,
+    "name": "bf_second_callee_ec94",
+    "bytes": 54
+  },
+  {
+    "address": 60620,
+    "name": "prochot_holdoff_callback",
+    "bytes": 10
+  },
+  {
+    "address": 60632,
+    "name": "FUN_ram_0000ecd8",
+    "bytes": 140
+  },
+  {
+    "address": 60772,
+    "name": "FUN_ram_0000ed64",
+    "bytes": 130
+  },
+  {
+    "address": 60904,
+    "name": "FUN_ram_0000ede8",
+    "bytes": 86
+  },
+  {
+    "address": 60992,
+    "name": "FUN_ram_0000ee40",
+    "bytes": 76
+  },
+  {
+    "address": 61068,
+    "name": "FUN_ram_0000ee8c",
+    "bytes": 28
+  },
+  {
+    "address": 61096,
+    "name": "FUN_ram_0000eea8",
+    "bytes": 52
+  },
+  {
+    "address": 61160,
+    "name": "FUN_ram_0000eee8",
+    "bytes": 56
+  },
+  {
+    "address": 61888,
+    "name": "FUN_ram_0000f1c0",
+    "bytes": 108
+  },
+  {
+    "address": 61996,
+    "name": "FUN_ram_0000f22c",
+    "bytes": 10
+  },
+  {
+    "address": 62008,
+    "name": "FUN_ram_0000f238",
+    "bytes": 10
+  },
+  {
+    "address": 62020,
+    "name": "FUN_ram_0000f244",
+    "bytes": 36
+  },
+  {
+    "address": 62056,
+    "name": "FUN_ram_0000f268",
+    "bytes": 110
+  },
+  {
+    "address": 62168,
+    "name": "FUN_ram_0000f2d8",
+    "bytes": 92
+  },
+  {
+    "address": 62260,
+    "name": "FUN_ram_0000f334",
+    "bytes": 320
+  },
+  {
+    "address": 62580,
+    "name": "FUN_ram_0000f474",
+    "bytes": 36
+  },
+  {
+    "address": 62616,
+    "name": "FUN_ram_0000f498",
+    "bytes": 900
+  },
+  {
+    "address": 63516,
+    "name": "FUN_ram_0000f81c",
+    "bytes": 272
+  },
+  {
+    "address": 63788,
+    "name": "FUN_ram_0000f92c",
+    "bytes": 92
+  },
+  {
+    "address": 63880,
+    "name": "FUN_ram_0000f988",
+    "bytes": 92
+  },
+  {
+    "address": 63972,
+    "name": "FUN_ram_0000f9e4",
+    "bytes": 190
+  },
+  {
+    "address": 64164,
+    "name": "mailbox_66_callee",
+    "bytes": 82
+  },
+  {
+    "address": 64248,
+    "name": "FUN_ram_0000faf8",
+    "bytes": 78
+  },
+  {
+    "address": 64328,
+    "name": "FUN_ram_0000fb48",
+    "bytes": 34
+  },
+  {
+    "address": 64364,
+    "name": "FUN_ram_0000fb6c",
+    "bytes": 36
+  },
+  {
+    "address": 64504,
+    "name": "FUN_ram_0000fbf8",
+    "bytes": 170
+  },
+  {
+    "address": 64676,
+    "name": "FUN_ram_0000fca4",
+    "bytes": 356
+  },
+  {
+    "address": 65292,
+    "name": "FUN_ram_0000ff0c",
+    "bytes": 100
+  },
+  {
+    "address": 65392,
+    "name": "FUN_ram_0000ff70",
+    "bytes": 108
+  },
+  {
+    "address": 65500,
+    "name": "FUN_ram_0000ffdc",
+    "bytes": 76
+  },
+  {
+    "address": 65576,
+    "name": "FUN_ram_00010028",
+    "bytes": 202
+  },
+  {
+    "address": 65780,
+    "name": "FUN_ram_000100f4",
+    "bytes": 28
+  },
+  {
+    "address": 65808,
+    "name": "FUN_ram_00010110",
+    "bytes": 72
+  },
+  {
+    "address": 66120,
+    "name": "FUN_ram_00010248",
+    "bytes": 120
+  },
+  {
+    "address": 66240,
+    "name": "FUN_ram_000102c0",
+    "bytes": 24
+  },
+  {
+    "address": 66264,
+    "name": "FUN_ram_000102d8",
+    "bytes": 72
+  },
+  {
+    "address": 66336,
+    "name": "FUN_ram_00010320",
+    "bytes": 58
+  },
+  {
+    "address": 67384,
+    "name": "FUN_ram_00010738",
+    "bytes": 388
+  },
+  {
+    "address": 69760,
+    "name": "FUN_ram_00011080",
+    "bytes": 94
+  },
+  {
+    "address": 69856,
+    "name": "FUN_ram_000110e0",
+    "bytes": 58
+  },
+  {
+    "address": 69916,
+    "name": "timer_schedule",
+    "bytes": 90
+  },
+  {
+    "address": 70008,
+    "name": "timer_schedule_if_absent",
+    "bytes": 46
+  },
+  {
+    "address": 70056,
+    "name": "FUN_ram_000111a8",
+    "bytes": 158
+  },
+  {
+    "address": 70216,
+    "name": "FUN_ram_00011248",
+    "bytes": 34
+  },
+  {
+    "address": 70252,
+    "name": "FUN_ram_0001126c",
+    "bytes": 28
+  },
+  {
+    "address": 70280,
+    "name": "adapter_dependent_adc_threshold",
+    "bytes": 120
+  },
+  {
+    "address": 70484,
+    "name": "FUN_ram_00011354",
+    "bytes": 4
+  },
+  {
+    "address": 70488,
+    "name": "power_related_11358",
+    "bytes": 76
+  },
+  {
+    "address": 70564,
+    "name": "FUN_ram_000113a4",
+    "bytes": 154
+  },
+  {
+    "address": 70720,
+    "name": "FUN_ram_00011440",
+    "bytes": 14
+  },
+  {
+    "address": 70736,
+    "name": "FUN_ram_00011450",
+    "bytes": 22
+  },
+  {
+    "address": 70840,
+    "name": "FUN_ram_000114b8",
+    "bytes": 46
+  },
+  {
+    "address": 70888,
+    "name": "FUN_ram_000114e8",
+    "bytes": 46
+  },
+  {
+    "address": 70936,
+    "name": "FUN_ram_00011518",
+    "bytes": 46
+  },
+  {
+    "address": 70992,
+    "name": "FUN_ram_00011550",
+    "bytes": 30
+  },
+  {
+    "address": 71024,
+    "name": "FUN_ram_00011570",
+    "bytes": 96
+  },
+  {
+    "address": 71120,
+    "name": "FUN_ram_000115d0",
+    "bytes": 64
+  },
+  {
+    "address": 71184,
+    "name": "FUN_ram_00011610",
+    "bytes": 98
+  },
+  {
+    "address": 71284,
+    "name": "FUN_ram_00011674",
+    "bytes": 92
+  },
+  {
+    "address": 71376,
+    "name": "FUN_ram_000116d0",
+    "bytes": 78
+  },
+  {
+    "address": 71456,
+    "name": "FUN_ram_00011720",
+    "bytes": 28
+  },
+  {
+    "address": 71484,
+    "name": "FUN_ram_0001173c",
+    "bytes": 28
+  },
+  {
+    "address": 71512,
+    "name": "FUN_ram_00011758",
+    "bytes": 54
+  },
+  {
+    "address": 71600,
+    "name": "FUN_ram_000117b0",
+    "bytes": 62
+  },
+  {
+    "address": 71664,
+    "name": "FUN_ram_000117f0",
+    "bytes": 94
+  },
+  {
+    "address": 71760,
+    "name": "FUN_ram_00011850",
+    "bytes": 2
+  },
+  {
+    "address": 71764,
+    "name": "FUN_ram_00011854",
+    "bytes": 88
+  },
+  {
+    "address": 71852,
+    "name": "FUN_ram_000118ac",
+    "bytes": 38
+  },
+  {
+    "address": 71892,
+    "name": "FUN_ram_000118d4",
+    "bytes": 86
+  },
+  {
+    "address": 71980,
+    "name": "FUN_ram_0001192c",
+    "bytes": 84
+  },
+  {
+    "address": 72064,
+    "name": "FUN_ram_00011980",
+    "bytes": 24
+  },
+  {
+    "address": 72088,
+    "name": "FUN_ram_00011998",
+    "bytes": 86
+  },
+  {
+    "address": 72176,
+    "name": "FUN_ram_000119f0",
+    "bytes": 88
+  },
+  {
+    "address": 72264,
+    "name": "FUN_ram_00011a48",
+    "bytes": 10
+  },
+  {
+    "address": 72276,
+    "name": "FUN_ram_00011a54",
+    "bytes": 94
+  },
+  {
+    "address": 72372,
+    "name": "FUN_ram_00011ab4",
+    "bytes": 98
+  },
+  {
+    "address": 72472,
+    "name": "FUN_ram_00011b18",
+    "bytes": 74
+  },
+  {
+    "address": 72548,
+    "name": "FUN_ram_00011b64",
+    "bytes": 680
+  },
+  {
+    "address": 73228,
+    "name": "FUN_ram_00011e0c",
+    "bytes": 78
+  },
+  {
+    "address": 73308,
+    "name": "FUN_ram_00011e5c",
+    "bytes": 212
+  },
+  {
+    "address": 73520,
+    "name": "FUN_ram_00011f30",
+    "bytes": 74
+  },
+  {
+    "address": 73596,
+    "name": "FUN_ram_00011f7c",
+    "bytes": 74
+  },
+  {
+    "address": 73672,
+    "name": "FUN_ram_00011fc8",
+    "bytes": 130
+  },
+  {
+    "address": 73804,
+    "name": "FUN_ram_0001204c",
+    "bytes": 30
+  },
+  {
+    "address": 73836,
+    "name": "FUN_ram_0001206c",
+    "bytes": 30
+  },
+  {
+    "address": 73868,
+    "name": "FUN_ram_0001208c",
+    "bytes": 58
+  },
+  {
+    "address": 73928,
+    "name": "FUN_ram_000120c8",
+    "bytes": 42
+  },
+  {
+    "address": 73972,
+    "name": "thermal_config_candidate",
+    "bytes": 30
+  },
+  {
+    "address": 74032,
+    "name": "FUN_ram_00012130",
+    "bytes": 32
+  },
+  {
+    "address": 74064,
+    "name": "FUN_ram_00012150",
+    "bytes": 42
+  },
+  {
+    "address": 74112,
+    "name": "FUN_ram_00012180",
+    "bytes": 30
+  },
+  {
+    "address": 74144,
+    "name": "FUN_ram_000121a0",
+    "bytes": 34
+  },
+  {
+    "address": 74180,
+    "name": "FUN_ram_000121c4",
+    "bytes": 30
+  },
+  {
+    "address": 74212,
+    "name": "FUN_ram_000121e4",
+    "bytes": 46
+  },
+  {
+    "address": 74260,
+    "name": "FUN_ram_00012214",
+    "bytes": 30
+  },
+  {
+    "address": 74296,
+    "name": "FUN_ram_00012238",
+    "bytes": 30
+  },
+  {
+    "address": 74328,
+    "name": "FUN_ram_00012258",
+    "bytes": 30
+  },
+  {
+    "address": 74360,
+    "name": "FUN_ram_00012278",
+    "bytes": 30
+  },
+  {
+    "address": 74440,
+    "name": "FUN_ram_000122c8",
+    "bytes": 120
+  },
+  {
+    "address": 74560,
+    "name": "FUN_ram_00012340",
+    "bytes": 106
+  },
+  {
+    "address": 74668,
+    "name": "FUN_ram_000123ac",
+    "bytes": 208
+  },
+  {
+    "address": 74876,
+    "name": "FUN_ram_0001247c",
+    "bytes": 212
+  },
+  {
+    "address": 75088,
+    "name": "power_policy_update_state_machine",
+    "bytes": 306
+  },
+  {
+    "address": 75396,
+    "name": "FUN_ram_00012684",
+    "bytes": 86
+  },
+  {
+    "address": 75796,
+    "name": "FUN_ram_00012814",
+    "bytes": 72
+  },
+  {
+    "address": 75868,
+    "name": "FUN_ram_0001285c",
+    "bytes": 80
+  },
+  {
+    "address": 75948,
+    "name": "FUN_ram_000128ac",
+    "bytes": 126
+  },
+  {
+    "address": 76076,
+    "name": "FUN_ram_0001292c",
+    "bytes": 52
+  },
+  {
+    "address": 76128,
+    "name": "FUN_ram_00012960",
+    "bytes": 64
+  },
+  {
+    "address": 76192,
+    "name": "FUN_ram_000129a0",
+    "bytes": 118
+  },
+  {
+    "address": 76312,
+    "name": "FUN_ram_00012a18",
+    "bytes": 78
+  },
+  {
+    "address": 76392,
+    "name": "FUN_ram_00012a68",
+    "bytes": 172
+  },
+  {
+    "address": 76564,
+    "name": "FUN_ram_00012b14",
+    "bytes": 66
+  },
+  {
+    "address": 76632,
+    "name": "mailbox_3a_callee",
+    "bytes": 76
+  },
+  {
+    "address": 76708,
+    "name": "FUN_ram_00012ba4",
+    "bytes": 28
+  },
+  {
+    "address": 76736,
+    "name": "FUN_ram_00012bc0",
+    "bytes": 74
+  },
+  {
+    "address": 76812,
+    "name": "after_bf_update_b",
+    "bytes": 82
+  },
+  {
+    "address": 76980,
+    "name": "FUN_ram_00012cb4",
+    "bytes": 132
+  },
+  {
+    "address": 77112,
+    "name": "FUN_ram_00012d38",
+    "bytes": 94
+  },
+  {
+    "address": 77208,
+    "name": "FUN_ram_00012d98",
+    "bytes": 194
+  },
+  {
+    "address": 77404,
+    "name": "FUN_ram_00012e5c",
+    "bytes": 208
+  },
+  {
+    "address": 77612,
+    "name": "FUN_ram_00012f2c",
+    "bytes": 72
+  },
+  {
+    "address": 77684,
+    "name": "serial_peripheral_consistency_check_candidate",
+    "bytes": 238
+  },
+  {
+    "address": 77968,
+    "name": "FUN_ram_00013090",
+    "bytes": 68
+  },
+  {
+    "address": 78036,
+    "name": "FUN_ram_000130d4",
+    "bytes": 58
+  },
+  {
+    "address": 78096,
+    "name": "FUN_ram_00013110",
+    "bytes": 124
+  },
+  {
+    "address": 78220,
+    "name": "FUN_ram_0001318c",
+    "bytes": 78
+  },
+  {
+    "address": 78300,
+    "name": "FUN_ram_000131dc",
+    "bytes": 40
+  },
+  {
+    "address": 78340,
+    "name": "FUN_ram_00013204",
+    "bytes": 122
+  },
+  {
+    "address": 79292,
+    "name": "FUN_ram_000135bc",
+    "bytes": 32
+  },
+  {
+    "address": 79324,
+    "name": "FUN_ram_000135dc",
+    "bytes": 22
+  },
+  {
+    "address": 79348,
+    "name": "FUN_ram_000135f4",
+    "bytes": 260
+  },
+  {
+    "address": 79608,
+    "name": "FUN_ram_000136f8",
+    "bytes": 38
+  },
+  {
+    "address": 79648,
+    "name": "FUN_ram_00013720",
+    "bytes": 56
+  },
+  {
+    "address": 79704,
+    "name": "FUN_ram_00013758",
+    "bytes": 84
+  },
+  {
+    "address": 79788,
+    "name": "FUN_ram_000137ac",
+    "bytes": 46
+  },
+  {
+    "address": 79836,
+    "name": "FUN_ram_000137dc",
+    "bytes": 326
+  },
+  {
+    "address": 80164,
+    "name": "FUN_ram_00013924",
+    "bytes": 100
+  },
+  {
+    "address": 80264,
+    "name": "thermal_policy_candidate",
+    "bytes": 36
+  },
+  {
+    "address": 80300,
+    "name": "FUN_ram_000139ac",
+    "bytes": 140
+  },
+  {
+    "address": 80440,
+    "name": "FUN_ram_00013a38",
+    "bytes": 88
+  },
+  {
+    "address": 80528,
+    "name": "FUN_ram_00013a90",
+    "bytes": 116
+  },
+  {
+    "address": 80644,
+    "name": "FUN_ram_00013b04",
+    "bytes": 60
+  },
+  {
+    "address": 80704,
+    "name": "FUN_ram_00013b40",
+    "bytes": 54
+  },
+  {
+    "address": 80760,
+    "name": "FUN_ram_00013b78",
+    "bytes": 72
+  },
+  {
+    "address": 80832,
+    "name": "FUN_ram_00013bc0",
+    "bytes": 308
+  },
+  {
+    "address": 81140,
+    "name": "FUN_ram_00013cf4",
+    "bytes": 268
+  },
+  {
+    "address": 81408,
+    "name": "FUN_ram_00013e00",
+    "bytes": 146
+  },
+  {
+    "address": 81556,
+    "name": "FUN_ram_00013e94",
+    "bytes": 66
+  },
+  {
+    "address": 81624,
+    "name": "FUN_ram_00013ed8",
+    "bytes": 56
+  },
+  {
+    "address": 81680,
+    "name": "FUN_ram_00013f10",
+    "bytes": 344
+  },
+  {
+    "address": 82024,
+    "name": "gpio_read_candidate",
+    "bytes": 44
+  },
+  {
+    "address": 82068,
+    "name": "gpio_write_candidate",
+    "bytes": 52
+  },
+  {
+    "address": 82120,
+    "name": "FUN_ram_000140c8",
+    "bytes": 28
+  },
+  {
+    "address": 82148,
+    "name": "FUN_ram_000140e4",
+    "bytes": 32
+  },
+  {
+    "address": 82192,
+    "name": "FUN_ram_00014110",
+    "bytes": 764
+  },
+  {
+    "address": 82956,
+    "name": "FUN_ram_0001440c",
+    "bytes": 24
+  },
+  {
+    "address": 82980,
+    "name": "FUN_ram_00014424",
+    "bytes": 26
+  },
+  {
+    "address": 83008,
+    "name": "FUN_ram_00014440",
+    "bytes": 24
+  },
+  {
+    "address": 83032,
+    "name": "FUN_ram_00014458",
+    "bytes": 34
+  },
+  {
+    "address": 83128,
+    "name": "FUN_ram_000144b8",
+    "bytes": 30
+  },
+  {
+    "address": 83160,
+    "name": "FUN_ram_000144d8",
+    "bytes": 24
+  },
+  {
+    "address": 83184,
+    "name": "FUN_ram_000144f0",
+    "bytes": 34
+  },
+  {
+    "address": 83220,
+    "name": "FUN_ram_00014514",
+    "bytes": 86
+  },
+  {
+    "address": 83308,
+    "name": "FUN_ram_0001456c",
+    "bytes": 10
+  },
+  {
+    "address": 83320,
+    "name": "FUN_ram_00014578",
+    "bytes": 46
+  },
+  {
+    "address": 83368,
+    "name": "FUN_ram_000145a8",
+    "bytes": 38
+  },
+  {
+    "address": 83408,
+    "name": "FUN_ram_000145d0",
+    "bytes": 154
+  },
+  {
+    "address": 83564,
+    "name": "FUN_ram_0001466c",
+    "bytes": 152
+  },
+  {
+    "address": 83716,
+    "name": "FUN_ram_00014704",
+    "bytes": 468
+  },
+  {
+    "address": 84360,
+    "name": "FUN_ram_00014988",
+    "bytes": 20
+  },
+  {
+    "address": 84380,
+    "name": "FUN_ram_0001499c",
+    "bytes": 108
+  },
+  {
+    "address": 84488,
+    "name": "FUN_ram_00014a08",
+    "bytes": 92
+  },
+  {
+    "address": 84580,
+    "name": "FUN_ram_00014a64",
+    "bytes": 94
+  },
+  {
+    "address": 84760,
+    "name": "FUN_ram_00014b18",
+    "bytes": 152
+  },
+  {
+    "address": 84912,
+    "name": "FUN_ram_00014bb0",
+    "bytes": 56
+  },
+  {
+    "address": 84968,
+    "name": "FUN_ram_00014be8",
+    "bytes": 52
+  },
+  {
+    "address": 85020,
+    "name": "FUN_ram_00014c1c",
+    "bytes": 38
+  },
+  {
+    "address": 85104,
+    "name": "FUN_ram_00014c70",
+    "bytes": 168
+  },
+  {
+    "address": 85272,
+    "name": "FUN_ram_00014d18",
+    "bytes": 104
+  },
+  {
+    "address": 85376,
+    "name": "FUN_ram_00014d80",
+    "bytes": 24
+  },
+  {
+    "address": 85400,
+    "name": "FUN_ram_00014d98",
+    "bytes": 14
+  },
+  {
+    "address": 85472,
+    "name": "FUN_ram_00014de0",
+    "bytes": 96
+  },
+  {
+    "address": 85568,
+    "name": "FUN_ram_00014e40",
+    "bytes": 4
+  },
+  {
+    "address": 85572,
+    "name": "FUN_ram_00014e44",
+    "bytes": 58
+  },
+  {
+    "address": 85632,
+    "name": "FUN_ram_00014e80",
+    "bytes": 84
+  },
+  {
+    "address": 85716,
+    "name": "FUN_ram_00014ed4",
+    "bytes": 44
+  },
+  {
+    "address": 85760,
+    "name": "FUN_ram_00014f00",
+    "bytes": 30
+  },
+  {
+    "address": 85820,
+    "name": "FUN_ram_00014f3c",
+    "bytes": 28
+  },
+  {
+    "address": 85848,
+    "name": "FUN_ram_00014f58",
+    "bytes": 24
+  },
+  {
+    "address": 85872,
+    "name": "FUN_ram_00014f70",
+    "bytes": 14
+  },
+  {
+    "address": 85900,
+    "name": "mailbox_8d_callee",
+    "bytes": 54
+  },
+  {
+    "address": 85956,
+    "name": "FUN_ram_00014fc4",
+    "bytes": 28
+  },
+  {
+    "address": 85984,
+    "name": "FUN_ram_00014fe0",
+    "bytes": 20
+  },
+  {
+    "address": 86004,
+    "name": "FUN_ram_00014ff4",
+    "bytes": 18
+  },
+  {
+    "address": 86024,
+    "name": "FUN_ram_00015008",
+    "bytes": 52
+  },
+  {
+    "address": 86080,
+    "name": "FUN_ram_00015040",
+    "bytes": 4
+  },
+  {
+    "address": 86084,
+    "name": "FUN_ram_00015044",
+    "bytes": 98
+  },
+  {
+    "address": 86184,
+    "name": "FUN_ram_000150a8",
+    "bytes": 22
+  },
+  {
+    "address": 86316,
+    "name": "FUN_ram_0001512c",
+    "bytes": 44
+  },
+  {
+    "address": 86360,
+    "name": "FUN_ram_00015158",
+    "bytes": 82
+  },
+  {
+    "address": 86444,
+    "name": "FUN_ram_000151ac",
+    "bytes": 40
+  },
+  {
+    "address": 86484,
+    "name": "FUN_ram_000151d4",
+    "bytes": 28
+  },
+  {
+    "address": 86560,
+    "name": "FUN_ram_00015220",
+    "bytes": 28
+  },
+  {
+    "address": 86588,
+    "name": "FUN_ram_0001523c",
+    "bytes": 58
+  },
+  {
+    "address": 86648,
+    "name": "FUN_ram_00015278",
+    "bytes": 76
+  },
+  {
+    "address": 86724,
+    "name": "FUN_ram_000152c4",
+    "bytes": 32
+  },
+  {
+    "address": 86756,
+    "name": "FUN_ram_000152e4",
+    "bytes": 54
+  },
+  {
+    "address": 86812,
+    "name": "FUN_ram_0001531c",
+    "bytes": 30
+  },
+  {
+    "address": 86844,
+    "name": "FUN_ram_0001533c",
+    "bytes": 30
+  },
+  {
+    "address": 86876,
+    "name": "FUN_ram_0001535c",
+    "bytes": 42
+  },
+  {
+    "address": 86920,
+    "name": "FUN_ram_00015388",
+    "bytes": 40
+  },
+  {
+    "address": 86968,
+    "name": "FUN_ram_000153b8",
+    "bytes": 78
+  },
+  {
+    "address": 87048,
+    "name": "FUN_ram_00015408",
+    "bytes": 52
+  },
+  {
+    "address": 87100,
+    "name": "FUN_ram_0001543c",
+    "bytes": 100
+  },
+  {
+    "address": 87200,
+    "name": "FUN_ram_000154a0",
+    "bytes": 74
+  },
+  {
+    "address": 87276,
+    "name": "FUN_ram_000154ec",
+    "bytes": 44
+  },
+  {
+    "address": 87320,
+    "name": "FUN_ram_00015518",
+    "bytes": 34
+  },
+  {
+    "address": 87356,
+    "name": "FUN_ram_0001553c",
+    "bytes": 232
+  },
+  {
+    "address": 87588,
+    "name": "mailbox_97_callee",
+    "bytes": 120
+  },
+  {
+    "address": 87708,
+    "name": "mailbox_2e_fan_query_handler",
+    "bytes": 68
+  },
+  {
+    "address": 87972,
+    "name": "fan_invalid_command",
+    "bytes": 18
+  },
+  {
+    "address": 87992,
+    "name": "fan_get_state_candidate",
+    "bytes": 56
+  },
+  {
+    "address": 88048,
+    "name": "fan_set_state_candidate",
+    "bytes": 92
+  },
+  {
+    "address": 88140,
+    "name": "fan_nominal_speed_candidate",
+    "bytes": 38
+  },
+  {
+    "address": 88180,
+    "name": "mailbox_bb_callee",
+    "bytes": 156
+  },
+  {
+    "address": 88336,
+    "name": "mailbox_fa_fan_auto_handler",
+    "bytes": 94
+  },
+  {
+    "address": 88784,
+    "name": "FUN_ram_00015ad0",
+    "bytes": 92
+  },
+  {
+    "address": 88876,
+    "name": "FUN_ram_00015b2c",
+    "bytes": 98
+  },
+  {
+    "address": 88976,
+    "name": "mailbox_98_callee",
+    "bytes": 126
+  },
+  {
+    "address": 89104,
+    "name": "FUN_ram_00015c10",
+    "bytes": 76
+  },
+  {
+    "address": 89180,
+    "name": "FUN_ram_00015c5c",
+    "bytes": 124
+  },
+  {
+    "address": 89304,
+    "name": "FUN_ram_00015cd8",
+    "bytes": 18
+  },
+  {
+    "address": 89324,
+    "name": "FUN_ram_00015cec",
+    "bytes": 104
+  },
+  {
+    "address": 89428,
+    "name": "FUN_ram_00015d54",
+    "bytes": 2
+  },
+  {
+    "address": 89432,
+    "name": "mailbox_22_callee",
+    "bytes": 18
+  },
+  {
+    "address": 89452,
+    "name": "FUN_ram_00015d6c",
+    "bytes": 22
+  },
+  {
+    "address": 89476,
+    "name": "FUN_ram_00015d84",
+    "bytes": 68
+  },
+  {
+    "address": 89544,
+    "name": "FUN_ram_00015dc8",
+    "bytes": 108
+  },
+  {
+    "address": 89652,
+    "name": "FUN_ram_00015e34",
+    "bytes": 96
+  },
+  {
+    "address": 89748,
+    "name": "FUN_ram_00015e94",
+    "bytes": 326
+  },
+  {
+    "address": 90124,
+    "name": "FUN_ram_0001600c",
+    "bytes": 70
+  },
+  {
+    "address": 90220,
+    "name": "FUN_ram_0001606c",
+    "bytes": 84
+  },
+  {
+    "address": 90304,
+    "name": "FUN_ram_000160c0",
+    "bytes": 40
+  },
+  {
+    "address": 90344,
+    "name": "FUN_ram_000160e8",
+    "bytes": 70
+  },
+  {
+    "address": 90416,
+    "name": "FUN_ram_00016130",
+    "bytes": 126
+  },
+  {
+    "address": 90544,
+    "name": "FUN_ram_000161b0",
+    "bytes": 124
+  },
+  {
+    "address": 90668,
+    "name": "FUN_ram_0001622c",
+    "bytes": 134
+  },
+  {
+    "address": 90804,
+    "name": "FUN_ram_000162b4",
+    "bytes": 26
+  },
+  {
+    "address": 91304,
+    "name": "FUN_ram_000164a8",
+    "bytes": 86
+  },
+  {
+    "address": 91392,
+    "name": "FUN_ram_00016500",
+    "bytes": 52
+  },
+  {
+    "address": 91444,
+    "name": "FUN_ram_00016534",
+    "bytes": 220
+  },
+  {
+    "address": 91664,
+    "name": "FUN_ram_00016610",
+    "bytes": 12
+  },
+  {
+    "address": 91676,
+    "name": "FUN_ram_0001661c",
+    "bytes": 32
+  },
+  {
+    "address": 91708,
+    "name": "FUN_ram_0001663c",
+    "bytes": 18
+  },
+  {
+    "address": 91728,
+    "name": "FUN_ram_00016650",
+    "bytes": 18
+  },
+  {
+    "address": 91748,
+    "name": "FUN_ram_00016664",
+    "bytes": 84
+  },
+  {
+    "address": 91832,
+    "name": "FUN_ram_000166b8",
+    "bytes": 12
+  },
+  {
+    "address": 91844,
+    "name": "FUN_ram_000166c4",
+    "bytes": 198
+  },
+  {
+    "address": 92044,
+    "name": "FUN_ram_0001678c",
+    "bytes": 58
+  },
+  {
+    "address": 92104,
+    "name": "FUN_ram_000167c8",
+    "bytes": 290
+  },
+  {
+    "address": 92396,
+    "name": "FUN_ram_000168ec",
+    "bytes": 30
+  },
+  {
+    "address": 92428,
+    "name": "FUN_ram_0001690c",
+    "bytes": 38
+  },
+  {
+    "address": 92468,
+    "name": "FUN_ram_00016934",
+    "bytes": 36
+  },
+  {
+    "address": 92504,
+    "name": "mailbox_25_callee",
+    "bytes": 32
+  },
+  {
+    "address": 92600,
+    "name": "FUN_ram_000169b8",
+    "bytes": 44
+  },
+  {
+    "address": 92644,
+    "name": "FUN_ram_000169e4",
+    "bytes": 306
+  },
+  {
+    "address": 92952,
+    "name": "FUN_ram_00016b18",
+    "bytes": 24
+  },
+  {
+    "address": 92976,
+    "name": "FUN_ram_00016b30",
+    "bytes": 112
+  },
+  {
+    "address": 93088,
+    "name": "fan1_read_rpm_candidate",
+    "bytes": 58
+  },
+  {
+    "address": 93148,
+    "name": "channel_b_setpoint_candidate",
+    "bytes": 82
+  },
+  {
+    "address": 93232,
+    "name": "fan1_read_tach_count",
+    "bytes": 44
+  },
+  {
+    "address": 93276,
+    "name": "FUN_ram_00016c5c",
+    "bytes": 112
+  },
+  {
+    "address": 93388,
+    "name": "fan0_read_rpm_candidate",
+    "bytes": 58
+  },
+  {
+    "address": 93448,
+    "name": "FUN_ram_00016d08",
+    "bytes": 272
+  },
+  {
+    "address": 93720,
+    "name": "channel_a_setpoint_candidate",
+    "bytes": 78
+  },
+  {
+    "address": 93800,
+    "name": "fan0_read_tach_count",
+    "bytes": 16
+  },
+  {
+    "address": 93816,
+    "name": "FUN_ram_00016e78",
+    "bytes": 28
+  },
+  {
+    "address": 93844,
+    "name": "FUN_ram_00016e94",
+    "bytes": 32
+  },
+  {
+    "address": 93876,
+    "name": "FUN_ram_00016eb4",
+    "bytes": 72
+  },
+  {
+    "address": 93948,
+    "name": "FUN_ram_00016efc",
+    "bytes": 74
+  },
+  {
+    "address": 94108,
+    "name": "FUN_ram_00016f9c",
+    "bytes": 82
+  },
+  {
+    "address": 94192,
+    "name": "FUN_ram_00016ff0",
+    "bytes": 16
+  },
+  {
+    "address": 94208,
+    "name": "FUN_ram_00017000",
+    "bytes": 80
+  },
+  {
+    "address": 94288,
+    "name": "FUN_ram_00017050",
+    "bytes": 44
+  },
+  {
+    "address": 94332,
+    "name": "FUN_ram_0001707c",
+    "bytes": 26
+  },
+  {
+    "address": 94360,
+    "name": "FUN_ram_00017098",
+    "bytes": 32
+  },
+  {
+    "address": 94392,
+    "name": "FUN_ram_000170b8",
+    "bytes": 54
+  },
+  {
+    "address": 94448,
+    "name": "FUN_ram_000170f0",
+    "bytes": 38
+  },
+  {
+    "address": 94488,
+    "name": "FUN_ram_00017118",
+    "bytes": 54
+  },
+  {
+    "address": 94544,
+    "name": "FUN_ram_00017150",
+    "bytes": 24
+  },
+  {
+    "address": 94644,
+    "name": "mailbox_99_callee",
+    "bytes": 76
+  },
+  {
+    "address": 94720,
+    "name": "FUN_ram_00017200",
+    "bytes": 44
+  },
+  {
+    "address": 94764,
+    "name": "power_related_1722c",
+    "bytes": 192
+  },
+  {
+    "address": 94956,
+    "name": "FUN_ram_000172ec",
+    "bytes": 8
+  },
+  {
+    "address": 94964,
+    "name": "FUN_ram_000172f4",
+    "bytes": 40
+  },
+  {
+    "address": 95004,
+    "name": "mailbox_41_callee",
+    "bytes": 82
+  },
+  {
+    "address": 95128,
+    "name": "FUN_ram_00017398",
+    "bytes": 124
+  },
+  {
+    "address": 95252,
+    "name": "FUN_ram_00017414",
+    "bytes": 82
+  },
+  {
+    "address": 95336,
+    "name": "FUN_ram_00017468",
+    "bytes": 18
+  },
+  {
+    "address": 95356,
+    "name": "FUN_ram_0001747c",
+    "bytes": 14
+  },
+  {
+    "address": 95372,
+    "name": "FUN_ram_0001748c",
+    "bytes": 48
+  },
+  {
+    "address": 95420,
+    "name": "FUN_ram_000174bc",
+    "bytes": 42
+  },
+  {
+    "address": 95464,
+    "name": "FUN_ram_000174e8",
+    "bytes": 44
+  },
+  {
+    "address": 96060,
+    "name": "FUN_ram_0001773c",
+    "bytes": 44
+  },
+  {
+    "address": 96224,
+    "name": "FUN_ram_000177e0",
+    "bytes": 38
+  },
+  {
+    "address": 96264,
+    "name": "mailbox_4e_callee",
+    "bytes": 60
+  },
+  {
+    "address": 96384,
+    "name": "FUN_ram_00017880",
+    "bytes": 130
+  },
+  {
+    "address": 96644,
+    "name": "mailbox_51_callee",
+    "bytes": 86
+  },
+  {
+    "address": 96732,
+    "name": "mailbox_4d_callee",
+    "bytes": 20
+  },
+  {
+    "address": 96752,
+    "name": "mailbox_4f_callee",
+    "bytes": 154
+  },
+  {
+    "address": 96908,
+    "name": "mailbox_50_callee",
+    "bytes": 288
+  },
+  {
+    "address": 97196,
+    "name": "FUN_ram_00017bac",
+    "bytes": 26
+  },
+  {
+    "address": 97224,
+    "name": "FUN_ram_00017bc8",
+    "bytes": 18
+  },
+  {
+    "address": 97244,
+    "name": "FUN_ram_00017bdc",
+    "bytes": 114
+  },
+  {
+    "address": 97360,
+    "name": "FUN_ram_00017c50",
+    "bytes": 2
+  },
+  {
+    "address": 97364,
+    "name": "FUN_ram_00017c54",
+    "bytes": 22
+  },
+  {
+    "address": 97388,
+    "name": "FUN_ram_00017c6c",
+    "bytes": 40
+  },
+  {
+    "address": 97428,
+    "name": "FUN_ram_00017c94",
+    "bytes": 64
+  },
+  {
+    "address": 97492,
+    "name": "FUN_ram_00017cd4",
+    "bytes": 28
+  },
+  {
+    "address": 97520,
+    "name": "FUN_ram_00017cf0",
+    "bytes": 84
+  },
+  {
+    "address": 97604,
+    "name": "FUN_ram_00017d44",
+    "bytes": 152
+  },
+  {
+    "address": 97756,
+    "name": "FUN_ram_00017ddc",
+    "bytes": 186
+  },
+  {
+    "address": 97944,
+    "name": "FUN_ram_00017e98",
+    "bytes": 10
+  },
+  {
+    "address": 97956,
+    "name": "FUN_ram_00017ea4",
+    "bytes": 24
+  },
+  {
+    "address": 97980,
+    "name": "FUN_ram_00017ebc",
+    "bytes": 162
+  },
+  {
+    "address": 98144,
+    "name": "FUN_ram_00017f60",
+    "bytes": 80
+  },
+  {
+    "address": 98224,
+    "name": "FUN_ram_00017fb0",
+    "bytes": 32
+  },
+  {
+    "address": 98256,
+    "name": "FUN_ram_00017fd0",
+    "bytes": 60
+  },
+  {
+    "address": 98316,
+    "name": "FUN_ram_0001800c",
+    "bytes": 62
+  },
+  {
+    "address": 98380,
+    "name": "FUN_ram_0001804c",
+    "bytes": 74
+  },
+  {
+    "address": 98456,
+    "name": "bf_update_sub_18098",
+    "bytes": 174
+  },
+  {
+    "address": 98632,
+    "name": "FUN_ram_00018148",
+    "bytes": 68
+  },
+  {
+    "address": 101384,
+    "name": "FUN_ram_00018c08",
+    "bytes": 16
+  },
+  {
+    "address": 101420,
+    "name": "FUN_ram_00018c2c",
+    "bytes": 4
+  },
+  {
+    "address": 101424,
+    "name": "FUN_ram_00018c30",
+    "bytes": 24
+  },
+  {
+    "address": 101448,
+    "name": "FUN_ram_00018c48",
+    "bytes": 4
+  },
+  {
+    "address": 101452,
+    "name": "FUN_ram_00018c4c",
+    "bytes": 22
+  },
+  {
+    "address": 101488,
+    "name": "FUN_ram_00018c70",
+    "bytes": 16
+  },
+  {
+    "address": 101504,
+    "name": "FUN_ram_00018c80",
+    "bytes": 4
+  },
+  {
+    "address": 101508,
+    "name": "FUN_ram_00018c84",
+    "bytes": 16
+  },
+  {
+    "address": 101524,
+    "name": "FUN_ram_00018c94",
+    "bytes": 16
+  },
+  {
+    "address": 101552,
+    "name": "FUN_ram_00018cb0",
+    "bytes": 16
+  },
+  {
+    "address": 101568,
+    "name": "FUN_ram_00018cc0",
+    "bytes": 16
+  },
+  {
+    "address": 101584,
+    "name": "FUN_ram_00018cd0",
+    "bytes": 16
+  },
+  {
+    "address": 101600,
+    "name": "FUN_ram_00018ce0",
+    "bytes": 44
+  },
+  {
+    "address": 101644,
+    "name": "FUN_ram_00018d0c",
+    "bytes": 110
+  },
+  {
+    "address": 101756,
+    "name": "FUN_ram_00018d7c",
+    "bytes": 92
+  },
+  {
+    "address": 101848,
+    "name": "mailbox_read_adapter_status_candidate",
+    "bytes": 70
+  },
+  {
+    "address": 101920,
+    "name": "FUN_ram_00018e20",
+    "bytes": 42
+  },
+  {
+    "address": 101964,
+    "name": "FUN_ram_00018e4c",
+    "bytes": 56
+  },
+  {
+    "address": 102020,
+    "name": "FUN_ram_00018e84",
+    "bytes": 172
+  },
+  {
+    "address": 102192,
+    "name": "FUN_ram_00018f30",
+    "bytes": 210
+  },
+  {
+    "address": 102404,
+    "name": "FUN_ram_00019004",
+    "bytes": 162
+  },
+  {
+    "address": 102568,
+    "name": "FUN_ram_000190a8",
+    "bytes": 196
+  },
+  {
+    "address": 102764,
+    "name": "FUN_ram_0001916c",
+    "bytes": 80
+  },
+  {
+    "address": 102956,
+    "name": "FUN_ram_0001922c",
+    "bytes": 30
+  },
+  {
+    "address": 103068,
+    "name": "mailbox_24_callee",
+    "bytes": 48
+  },
+  {
+    "address": 103248,
+    "name": "mailbox_21_callee",
+    "bytes": 34
+  },
+  {
+    "address": 103284,
+    "name": "FUN_ram_00019374",
+    "bytes": 38
+  },
+  {
+    "address": 103324,
+    "name": "mailbox_99_special_callee",
+    "bytes": 96
+  },
+  {
+    "address": 103420,
+    "name": "FUN_ram_000193fc",
+    "bytes": 64
+  },
+  {
+    "address": 103484,
+    "name": "FUN_ram_0001943c",
+    "bytes": 34
+  },
+  {
+    "address": 103520,
+    "name": "FUN_ram_00019460",
+    "bytes": 28
+  },
+  {
+    "address": 103548,
+    "name": "FUN_ram_0001947c",
+    "bytes": 158
+  },
+  {
+    "address": 103708,
+    "name": "FUN_ram_0001951c",
+    "bytes": 98
+  },
+  {
+    "address": 103808,
+    "name": "FUN_ram_00019580",
+    "bytes": 164
+  },
+  {
+    "address": 103972,
+    "name": "FUN_ram_00019624",
+    "bytes": 198
+  },
+  {
+    "address": 104400,
+    "name": "FUN_ram_000197d0",
+    "bytes": 40
+  },
+  {
+    "address": 104560,
+    "name": "FUN_ram_00019870",
+    "bytes": 28
+  },
+  {
+    "address": 104588,
+    "name": "FUN_ram_0001988c",
+    "bytes": 58
+  },
+  {
+    "address": 104768,
+    "name": "FUN_ram_00019940",
+    "bytes": 262
+  },
+  {
+    "address": 105032,
+    "name": "FUN_ram_00019a48",
+    "bytes": 68
+  },
+  {
+    "address": 105100,
+    "name": "FUN_ram_00019a8c",
+    "bytes": 56
+  },
+  {
+    "address": 105156,
+    "name": "FUN_ram_00019ac4",
+    "bytes": 78
+  },
+  {
+    "address": 105236,
+    "name": "FUN_ram_00019b14",
+    "bytes": 108
+  },
+  {
+    "address": 105344,
+    "name": "FUN_ram_00019b80",
+    "bytes": 100
+  },
+  {
+    "address": 105444,
+    "name": "FUN_ram_00019be4",
+    "bytes": 126
+  },
+  {
+    "address": 105572,
+    "name": "FUN_ram_00019c64",
+    "bytes": 68
+  },
+  {
+    "address": 105640,
+    "name": "FUN_ram_00019ca8",
+    "bytes": 74
+  },
+  {
+    "address": 106088,
+    "name": "FUN_ram_00019e68",
+    "bytes": 24
+  },
+  {
+    "address": 106112,
+    "name": "FUN_ram_00019e80",
+    "bytes": 184
+  },
+  {
+    "address": 106296,
+    "name": "FUN_ram_00019f38",
+    "bytes": 54
+  },
+  {
+    "address": 106352,
+    "name": "FUN_ram_00019f70",
+    "bytes": 142
+  },
+  {
+    "address": 106496,
+    "name": "thunk_FUN_ram_0001a024",
+    "bytes": 2
+  },
+  {
+    "address": 106532,
+    "name": "FUN_ram_0001a024",
+    "bytes": 46
+  },
+  {
+    "address": 106544,
+    "name": "FUN_ram_0001a030",
+    "bytes": 74
+  },
+  {
+    "address": 106620,
+    "name": "FUN_ram_0001a07c",
+    "bytes": 16
+  },
+  {
+    "address": 106636,
+    "name": "FUN_ram_0001a08c",
+    "bytes": 58
+  },
+  {
+    "address": 106696,
+    "name": "FUN_ram_0001a0c8",
+    "bytes": 60
+  },
+  {
+    "address": 106756,
+    "name": "FUN_ram_0001a104",
+    "bytes": 38
+  },
+  {
+    "address": 106796,
+    "name": "FUN_ram_0001a12c",
+    "bytes": 54
+  },
+  {
+    "address": 106852,
+    "name": "FUN_ram_0001a164",
+    "bytes": 66
+  },
+  {
+    "address": 106920,
+    "name": "FUN_ram_0001a1a8",
+    "bytes": 70
+  },
+  {
+    "address": 106992,
+    "name": "FUN_ram_0001a1f0",
+    "bytes": 22
+  },
+  {
+    "address": 107016,
+    "name": "FUN_ram_0001a208",
+    "bytes": 36
+  },
+  {
+    "address": 107052,
+    "name": "FUN_ram_0001a22c",
+    "bytes": 90
+  },
+  {
+    "address": 107144,
+    "name": "FUN_ram_0001a288",
+    "bytes": 102
+  },
+  {
+    "address": 107344,
+    "name": "FUN_ram_0001a350",
+    "bytes": 16
+  },
+  {
+    "address": 107360,
+    "name": "FUN_ram_0001a360",
+    "bytes": 46
+  },
+  {
+    "address": 107408,
+    "name": "FUN_ram_0001a390",
+    "bytes": 126
+  },
+  {
+    "address": 107560,
+    "name": "FUN_ram_0001a428",
+    "bytes": 26
+  },
+  {
+    "address": 107588,
+    "name": "power_related_1a444",
+    "bytes": 142
+  },
+  {
+    "address": 107952,
+    "name": "FUN_ram_0001a5b0",
+    "bytes": 18
+  },
+  {
+    "address": 108164,
+    "name": "FUN_ram_0001a684",
+    "bytes": 16
+  },
+  {
+    "address": 108180,
+    "name": "FUN_ram_0001a694",
+    "bytes": 66
+  },
+  {
+    "address": 109116,
+    "name": "FUN_ram_0001aa3c",
+    "bytes": 116
+  },
+  {
+    "address": 109232,
+    "name": "FUN_ram_0001aab0",
+    "bytes": 18
+  },
+  {
+    "address": 109252,
+    "name": "FUN_ram_0001aac4",
+    "bytes": 122
+  },
+  {
+    "address": 109376,
+    "name": "FUN_ram_0001ab40",
+    "bytes": 46
+  },
+  {
+    "address": 109424,
+    "name": "FUN_ram_0001ab70",
+    "bytes": 82
+  },
+  {
+    "address": 109508,
+    "name": "FUN_ram_0001abc4",
+    "bytes": 280
+  },
+  {
+    "address": 109788,
+    "name": "FUN_ram_0001acdc",
+    "bytes": 138
+  },
+  {
+    "address": 109928,
+    "name": "FUN_ram_0001ad68",
+    "bytes": 156
+  },
+  {
+    "address": 110084,
+    "name": "FUN_ram_0001ae04",
+    "bytes": 110
+  },
+  {
+    "address": 110268,
+    "name": "FUN_ram_0001aebc",
+    "bytes": 24
+  },
+  {
+    "address": 110528,
+    "name": "FUN_ram_0001afc0",
+    "bytes": 18
+  },
+  {
+    "address": 110548,
+    "name": "FUN_ram_0001afd4",
+    "bytes": 110
+  },
+  {
+    "address": 110660,
+    "name": "FUN_ram_0001b044",
+    "bytes": 18
+  },
+  {
+    "address": 110680,
+    "name": "FUN_ram_0001b058",
+    "bytes": 30
+  },
+  {
+    "address": 110712,
+    "name": "FUN_ram_0001b078",
+    "bytes": 136
+  },
+  {
+    "address": 110848,
+    "name": "FUN_ram_0001b100",
+    "bytes": 80
+  },
+  {
+    "address": 110928,
+    "name": "FUN_ram_0001b150",
+    "bytes": 362
+  },
+  {
+    "address": 111292,
+    "name": "FUN_ram_0001b2bc",
+    "bytes": 32
+  },
+  {
+    "address": 111324,
+    "name": "FUN_ram_0001b2dc",
+    "bytes": 100
+  },
+  {
+    "address": 111424,
+    "name": "FUN_ram_0001b340",
+    "bytes": 54
+  },
+  {
+    "address": 111480,
+    "name": "FUN_ram_0001b378",
+    "bytes": 104
+  },
+  {
+    "address": 111584,
+    "name": "FUN_ram_0001b3e0",
+    "bytes": 66
+  },
+  {
+    "address": 111652,
+    "name": "FUN_ram_0001b424",
+    "bytes": 66
+  },
+  {
+    "address": 111720,
+    "name": "FUN_ram_0001b468",
+    "bytes": 116
+  },
+  {
+    "address": 111836,
+    "name": "FUN_ram_0001b4dc",
+    "bytes": 50
+  },
+  {
+    "address": 111888,
+    "name": "FUN_ram_0001b510",
+    "bytes": 46
+  },
+  {
+    "address": 111936,
+    "name": "FUN_ram_0001b540",
+    "bytes": 24
+  },
+  {
+    "address": 111960,
+    "name": "FUN_ram_0001b558",
+    "bytes": 34
+  },
+  {
+    "address": 111996,
+    "name": "FUN_ram_0001b57c",
+    "bytes": 72
+  },
+  {
+    "address": 112068,
+    "name": "FUN_ram_0001b5c4",
+    "bytes": 24
+  },
+  {
+    "address": 112092,
+    "name": "FUN_ram_0001b5dc",
+    "bytes": 198
+  },
+  {
+    "address": 112292,
+    "name": "FUN_ram_0001b6a4",
+    "bytes": 24
+  },
+  {
+    "address": 112316,
+    "name": "FUN_ram_0001b6bc",
+    "bytes": 198
+  },
+  {
+    "address": 112516,
+    "name": "FUN_ram_0001b784",
+    "bytes": 102
+  },
+  {
+    "address": 112620,
+    "name": "FUN_ram_0001b7ec",
+    "bytes": 46
+  },
+  {
+    "address": 112668,
+    "name": "FUN_ram_0001b81c",
+    "bytes": 10
+  },
+  {
+    "address": 112680,
+    "name": "FUN_ram_0001b828",
+    "bytes": 36
+  },
+  {
+    "address": 112716,
+    "name": "FUN_ram_0001b84c",
+    "bytes": 12
+  },
+  {
+    "address": 112728,
+    "name": "FUN_ram_0001b858",
+    "bytes": 128
+  },
+  {
+    "address": 112908,
+    "name": "FUN_ram_0001b90c",
+    "bytes": 46
+  },
+  {
+    "address": 113308,
+    "name": "FUN_ram_0001ba9c",
+    "bytes": 26
+  },
+  {
+    "address": 113336,
+    "name": "FUN_ram_0001bab8",
+    "bytes": 58
+  },
+  {
+    "address": 113396,
+    "name": "FUN_ram_0001baf4",
+    "bytes": 42
+  },
+  {
+    "address": 114324,
+    "name": "FUN_ram_0001be94",
+    "bytes": 18
+  },
+  {
+    "address": 114344,
+    "name": "FUN_ram_0001bea8",
+    "bytes": 20
+  },
+  {
+    "address": 114364,
+    "name": "FUN_ram_0001bebc",
+    "bytes": 28
+  },
+  {
+    "address": 114392,
+    "name": "FUN_ram_0001bed8",
+    "bytes": 50
+  },
+  {
+    "address": 114444,
+    "name": "FUN_ram_0001bf0c",
+    "bytes": 18
+  },
+  {
+    "address": 114464,
+    "name": "FUN_ram_0001bf20",
+    "bytes": 18
+  },
+  {
+    "address": 114484,
+    "name": "FUN_ram_0001bf34",
+    "bytes": 18
+  },
+  {
+    "address": 114504,
+    "name": "FUN_ram_0001bf48",
+    "bytes": 64
+  },
+  {
+    "address": 114568,
+    "name": "FUN_ram_0001bf88",
+    "bytes": 322
+  },
+  {
+    "address": 114892,
+    "name": "FUN_ram_0001c0cc",
+    "bytes": 52
+  },
+  {
+    "address": 114944,
+    "name": "mailbox_8d_other_callee",
+    "bytes": 86
+  },
+  {
+    "address": 115032,
+    "name": "FUN_ram_0001c158",
+    "bytes": 114
+  },
+  {
+    "address": 115172,
+    "name": "FUN_ram_0001c1e4",
+    "bytes": 20
+  },
+  {
+    "address": 115192,
+    "name": "FUN_ram_0001c1f8",
+    "bytes": 24
+  },
+  {
+    "address": 115216,
+    "name": "FUN_ram_0001c210",
+    "bytes": 142
+  },
+  {
+    "address": 115360,
+    "name": "FUN_ram_0001c2a0",
+    "bytes": 48
+  },
+  {
+    "address": 115408,
+    "name": "FUN_ram_0001c2d0",
+    "bytes": 170
+  },
+  {
+    "address": 115580,
+    "name": "FUN_ram_0001c37c",
+    "bytes": 74
+  },
+  {
+    "address": 115656,
+    "name": "FUN_ram_0001c3c8",
+    "bytes": 114
+  },
+  {
+    "address": 115772,
+    "name": "FUN_ram_0001c43c",
+    "bytes": 72
+  },
+  {
+    "address": 115844,
+    "name": "FUN_ram_0001c484",
+    "bytes": 106
+  },
+  {
+    "address": 115952,
+    "name": "FUN_ram_0001c4f0",
+    "bytes": 22
+  },
+  {
+    "address": 115976,
+    "name": "FUN_ram_0001c508",
+    "bytes": 12
+  },
+  {
+    "address": 115988,
+    "name": "FUN_ram_0001c514",
+    "bytes": 66
+  },
+  {
+    "address": 116056,
+    "name": "FUN_ram_0001c558",
+    "bytes": 52
+  },
+  {
+    "address": 116156,
+    "name": "FUN_ram_0001c5bc",
+    "bytes": 324
+  },
+  {
+    "address": 116520,
+    "name": "FUN_ram_0001c728",
+    "bytes": 78
+  },
+  {
+    "address": 116600,
+    "name": "FUN_ram_0001c778",
+    "bytes": 42
+  },
+  {
+    "address": 116644,
+    "name": "FUN_ram_0001c7a4",
+    "bytes": 46
+  },
+  {
+    "address": 116692,
+    "name": "FUN_ram_0001c7d4",
+    "bytes": 190
+  },
+  {
+    "address": 116884,
+    "name": "FUN_ram_0001c894",
+    "bytes": 102
+  },
+  {
+    "address": 116988,
+    "name": "FUN_ram_0001c8fc",
+    "bytes": 126
+  },
+  {
+    "address": 117116,
+    "name": "FUN_ram_0001c97c",
+    "bytes": 76
+  },
+  {
+    "address": 117192,
+    "name": "FUN_ram_0001c9c8",
+    "bytes": 100
+  },
+  {
+    "address": 117292,
+    "name": "FUN_ram_0001ca2c",
+    "bytes": 114
+  },
+  {
+    "address": 117408,
+    "name": "FUN_ram_0001caa0",
+    "bytes": 34
+  },
+  {
+    "address": 117444,
+    "name": "FUN_ram_0001cac4",
+    "bytes": 16
+  },
+  {
+    "address": 117460,
+    "name": "FUN_ram_0001cad4",
+    "bytes": 54
+  },
+  {
+    "address": 117516,
+    "name": "FUN_ram_0001cb0c",
+    "bytes": 20
+  },
+  {
+    "address": 117536,
+    "name": "FUN_ram_0001cb20",
+    "bytes": 28
+  },
+  {
+    "address": 117564,
+    "name": "FUN_ram_0001cb3c",
+    "bytes": 14
+  },
+  {
+    "address": 117580,
+    "name": "FUN_ram_0001cb4c",
+    "bytes": 36
+  },
+  {
+    "address": 117616,
+    "name": "FUN_ram_0001cb70",
+    "bytes": 8
+  },
+  {
+    "address": 117624,
+    "name": "FUN_ram_0001cb78",
+    "bytes": 36
+  },
+  {
+    "address": 117660,
+    "name": "FUN_ram_0001cb9c",
+    "bytes": 260
+  },
+  {
+    "address": 117920,
+    "name": "FUN_ram_0001cca0",
+    "bytes": 24
+  },
+  {
+    "address": 117944,
+    "name": "FUN_ram_0001ccb8",
+    "bytes": 78
+  },
+  {
+    "address": 118024,
+    "name": "FUN_ram_0001cd08",
+    "bytes": 92
+  },
+  {
+    "address": 118116,
+    "name": "FUN_ram_0001cd64",
+    "bytes": 12
+  },
+  {
+    "address": 118128,
+    "name": "FUN_ram_0001cd70",
+    "bytes": 22
+  },
+  {
+    "address": 118196,
+    "name": "FUN_ram_0001cdb4",
+    "bytes": 80
+  },
+  {
+    "address": 118760,
+    "name": "FUN_ram_0001cfe8",
+    "bytes": 24
+  },
+  {
+    "address": 118852,
+    "name": "FUN_ram_0001d044",
+    "bytes": 28
+  },
+  {
+    "address": 118880,
+    "name": "mailbox_74_callee",
+    "bytes": 64
+  },
+  {
+    "address": 118944,
+    "name": "FUN_ram_0001d0a0",
+    "bytes": 34
+  },
+  {
+    "address": 118980,
+    "name": "FUN_ram_0001d0c4",
+    "bytes": 164
+  },
+  {
+    "address": 119144,
+    "name": "FUN_ram_0001d168",
+    "bytes": 38
+  },
+  {
+    "address": 119184,
+    "name": "FUN_ram_0001d190",
+    "bytes": 68
+  },
+  {
+    "address": 119252,
+    "name": "FUN_ram_0001d1d4",
+    "bytes": 66
+  },
+  {
+    "address": 119320,
+    "name": "FUN_ram_0001d218",
+    "bytes": 66
+  },
+  {
+    "address": 119444,
+    "name": "FUN_ram_0001d294",
+    "bytes": 200
+  },
+  {
+    "address": 119644,
+    "name": "FUN_ram_0001d35c",
+    "bytes": 18
+  },
+  {
+    "address": 119664,
+    "name": "FUN_ram_0001d370",
+    "bytes": 44
+  },
+  {
+    "address": 119708,
+    "name": "FUN_ram_0001d39c",
+    "bytes": 78
+  },
+  {
+    "address": 119788,
+    "name": "FUN_ram_0001d3ec",
+    "bytes": 188
+  },
+  {
+    "address": 119976,
+    "name": "FUN_ram_0001d4a8",
+    "bytes": 58
+  },
+  {
+    "address": 120036,
+    "name": "FUN_ram_0001d4e4",
+    "bytes": 44
+  },
+  {
+    "address": 120360,
+    "name": "FUN_ram_0001d628",
+    "bytes": 114
+  },
+  {
+    "address": 120476,
+    "name": "FUN_ram_0001d69c",
+    "bytes": 26
+  },
+  {
+    "address": 120504,
+    "name": "FUN_ram_0001d6b8",
+    "bytes": 60
+  },
+  {
+    "address": 120636,
+    "name": "FUN_ram_0001d73c",
+    "bytes": 226
+  },
+  {
+    "address": 121140,
+    "name": "FUN_ram_0001d934",
+    "bytes": 54
+  },
+  {
+    "address": 121196,
+    "name": "FUN_ram_0001d96c",
+    "bytes": 28
+  },
+  {
+    "address": 121296,
+    "name": "FUN_ram_0001d9d0",
+    "bytes": 34
+  },
+  {
+    "address": 121332,
+    "name": "FUN_ram_0001d9f4",
+    "bytes": 212
+  },
+  {
+    "address": 121544,
+    "name": "FUN_ram_0001dac8",
+    "bytes": 34
+  },
+  {
+    "address": 121580,
+    "name": "FUN_ram_0001daec",
+    "bytes": 84
+  },
+  {
+    "address": 121664,
+    "name": "candidate_smbus_read",
+    "bytes": 52
+  },
+  {
+    "address": 121716,
+    "name": "FUN_ram_0001db74",
+    "bytes": 72
+  },
+  {
+    "address": 121788,
+    "name": "FUN_ram_0001dbbc",
+    "bytes": 36
+  },
+  {
+    "address": 121824,
+    "name": "FUN_ram_0001dbe0",
+    "bytes": 72
+  },
+  {
+    "address": 121896,
+    "name": "FUN_ram_0001dc28",
+    "bytes": 54
+  },
+  {
+    "address": 121952,
+    "name": "FUN_ram_0001dc60",
+    "bytes": 72
+  },
+  {
+    "address": 122024,
+    "name": "FUN_ram_0001dca8",
+    "bytes": 98
+  },
+  {
+    "address": 122124,
+    "name": "FUN_ram_0001dd0c",
+    "bytes": 54
+  },
+  {
+    "address": 122180,
+    "name": "FUN_ram_0001dd44",
+    "bytes": 54
+  },
+  {
+    "address": 122236,
+    "name": "FUN_ram_0001dd7c",
+    "bytes": 58
+  },
+  {
+    "address": 122296,
+    "name": "FUN_ram_0001ddb8",
+    "bytes": 84
+  },
+  {
+    "address": 122380,
+    "name": "candidate_smbus_write",
+    "bytes": 32
+  },
+  {
+    "address": 122412,
+    "name": "FUN_ram_0001de2c",
+    "bytes": 84
+  },
+  {
+    "address": 122496,
+    "name": "FUN_ram_0001de80",
+    "bytes": 32
+  },
+  {
+    "address": 122528,
+    "name": "FUN_ram_0001dea0",
+    "bytes": 84
+  },
+  {
+    "address": 122612,
+    "name": "FUN_ram_0001def4",
+    "bytes": 944
+  },
+  {
+    "address": 123556,
+    "name": "FUN_ram_0001e2a4",
+    "bytes": 22
+  },
+  {
+    "address": 123580,
+    "name": "FUN_ram_0001e2bc",
+    "bytes": 64
+  },
+  {
+    "address": 123644,
+    "name": "FUN_ram_0001e2fc",
+    "bytes": 144
+  },
+  {
+    "address": 123820,
+    "name": "FUN_ram_0001e3ac",
+    "bytes": 30
+  },
+  {
+    "address": 123852,
+    "name": "FUN_ram_0001e3cc",
+    "bytes": 54
+  },
+  {
+    "address": 123908,
+    "name": "FUN_ram_0001e404",
+    "bytes": 46
+  },
+  {
+    "address": 123956,
+    "name": "FUN_ram_0001e434",
+    "bytes": 24
+  },
+  {
+    "address": 123980,
+    "name": "FUN_ram_0001e44c",
+    "bytes": 122
+  },
+  {
+    "address": 124104,
+    "name": "FUN_ram_0001e4c8",
+    "bytes": 40
+  },
+  {
+    "address": 124208,
+    "name": "mailbox_2c_callee",
+    "bytes": 168
+  },
+  {
+    "address": 124460,
+    "name": "mailbox_95_callee",
+    "bytes": 38
+  },
+  {
+    "address": 124728,
+    "name": "FUN_ram_0001e738",
+    "bytes": 28
+  },
+  {
+    "address": 124756,
+    "name": "mailbox_23_callee",
+    "bytes": 114
+  },
+  {
+    "address": 124896,
+    "name": "bf_update_sub_1e7e0",
+    "bytes": 70
+  },
+  {
+    "address": 124968,
+    "name": "bf_update_sub_1e828",
+    "bytes": 70
+  },
+  {
+    "address": 125040,
+    "name": "FUN_ram_0001e870",
+    "bytes": 76
+  },
+  {
+    "address": 125116,
+    "name": "thermal_table_init_candidate",
+    "bytes": 110
+  },
+  {
+    "address": 125416,
+    "name": "bf_update_sub_1e9e8",
+    "bytes": 46
+  },
+  {
+    "address": 125464,
+    "name": "FUN_ram_0001ea18",
+    "bytes": 18
+  },
+  {
+    "address": 125484,
+    "name": "after_bf_update_a",
+    "bytes": 48
+  },
+  {
+    "address": 125532,
+    "name": "FUN_ram_0001ea5c",
+    "bytes": 162
+  },
+  {
+    "address": 125696,
+    "name": "thermal_table_evaluate_candidate",
+    "bytes": 262
+  },
+  {
+    "address": 125960,
+    "name": "bf_update_sub_1ec08",
+    "bytes": 386
+  },
+  {
+    "address": 126348,
+    "name": "thermal_table_index_candidate",
+    "bytes": 64
+  },
+  {
+    "address": 126412,
+    "name": "bf_update_sub_1edcc",
+    "bytes": 124
+  },
+  {
+    "address": 126536,
+    "name": "FUN_ram_0001ee48",
+    "bytes": 126
+  },
+  {
+    "address": 126664,
+    "name": "FUN_ram_0001eec8",
+    "bytes": 32
+  },
+  {
+    "address": 126696,
+    "name": "mailbox_8d_get_candidate",
+    "bytes": 76
+  },
+  {
+    "address": 126772,
+    "name": "FUN_ram_0001ef34",
+    "bytes": 32
+  },
+  {
+    "address": 126804,
+    "name": "FUN_ram_0001ef54",
+    "bytes": 30
+  },
+  {
+    "address": 126836,
+    "name": "FUN_ram_0001ef74",
+    "bytes": 16
+  },
+  {
+    "address": 126852,
+    "name": "FUN_ram_0001ef84",
+    "bytes": 90
+  },
+  {
+    "address": 126968,
+    "name": "FUN_ram_0001eff8",
+    "bytes": 18
+  },
+  {
+    "address": 126988,
+    "name": "FUN_ram_0001f00c",
+    "bytes": 42
+  },
+  {
+    "address": 127200,
+    "name": "FUN_ram_0001f0e0",
+    "bytes": 62
+  },
+  {
+    "address": 127264,
+    "name": "FUN_ram_0001f120",
+    "bytes": 78
+  },
+  {
+    "address": 127344,
+    "name": "FUN_ram_0001f170",
+    "bytes": 208
+  },
+  {
+    "address": 127552,
+    "name": "FUN_ram_0001f240",
+    "bytes": 26
+  },
+  {
+    "address": 127580,
+    "name": "FUN_ram_0001f25c",
+    "bytes": 18
+  },
+  {
+    "address": 127760,
+    "name": "mailbox_26_callee",
+    "bytes": 72
+  },
+  {
+    "address": 127920,
+    "name": "FUN_ram_0001f3b0",
+    "bytes": 16
+  },
+  {
+    "address": 127936,
+    "name": "FUN_ram_0001f3c0",
+    "bytes": 20
+  },
+  {
+    "address": 127956,
+    "name": "FUN_ram_0001f3d4",
+    "bytes": 68
+  },
+  {
+    "address": 128024,
+    "name": "FUN_ram_0001f418",
+    "bytes": 40
+  },
+  {
+    "address": 128064,
+    "name": "FUN_ram_0001f440",
+    "bytes": 62
+  },
+  {
+    "address": 128128,
+    "name": "FUN_ram_0001f480",
+    "bytes": 62
+  },
+  {
+    "address": 128192,
+    "name": "FUN_ram_0001f4c0",
+    "bytes": 10
+  },
+  {
+    "address": 128204,
+    "name": "FUN_ram_0001f4cc",
+    "bytes": 34
+  },
+  {
+    "address": 128568,
+    "name": "FUN_ram_0001f638",
+    "bytes": 102
+  },
+  {
+    "address": 128672,
+    "name": "FUN_ram_0001f6a0",
+    "bytes": 16
+  },
+  {
+    "address": 128688,
+    "name": "FUN_ram_0001f6b0",
+    "bytes": 44
+  },
+  {
+    "address": 128732,
+    "name": "FUN_ram_0001f6dc",
+    "bytes": 38
+  },
+  {
+    "address": 128772,
+    "name": "FUN_ram_0001f704",
+    "bytes": 102
+  },
+  {
+    "address": 128952,
+    "name": "FUN_ram_0001f7b8",
+    "bytes": 26
+  },
+  {
+    "address": 128980,
+    "name": "FUN_ram_0001f7d4",
+    "bytes": 82
+  },
+  {
+    "address": 129064,
+    "name": "FUN_ram_0001f828",
+    "bytes": 64
+  },
+  {
+    "address": 129128,
+    "name": "FUN_ram_0001f868",
+    "bytes": 112
+  },
+  {
+    "address": 129240,
+    "name": "FUN_ram_0001f8d8",
+    "bytes": 120
+  },
+  {
+    "address": 129360,
+    "name": "FUN_ram_0001f950",
+    "bytes": 32
+  },
+  {
+    "address": 129372,
+    "name": "FUN_ram_0001f95c",
+    "bytes": 12
+  },
+  {
+    "address": 129396,
+    "name": "FUN_ram_0001f974",
+    "bytes": 12
+  },
+  {
+    "address": 129408,
+    "name": "FUN_ram_0001f980",
+    "bytes": 12
+  },
+  {
+    "address": 129420,
+    "name": "FUN_ram_0001f98c",
+    "bytes": 12
+  },
+  {
+    "address": 129432,
+    "name": "FUN_ram_0001f998",
+    "bytes": 12
+  },
+  {
+    "address": 129444,
+    "name": "FUN_ram_0001f9a4",
+    "bytes": 12
+  },
+  {
+    "address": 129456,
+    "name": "FUN_ram_0001f9b0",
+    "bytes": 32
+  },
+  {
+    "address": 129468,
+    "name": "FUN_ram_0001f9bc",
+    "bytes": 12
+  },
+  {
+    "address": 129480,
+    "name": "FUN_ram_0001f9c8",
+    "bytes": 12
+  },
+  {
+    "address": 129492,
+    "name": "FUN_ram_0001f9d4",
+    "bytes": 12
+  },
+  {
+    "address": 129504,
+    "name": "FUN_ram_0001f9e0",
+    "bytes": 32
+  },
+  {
+    "address": 129516,
+    "name": "FUN_ram_0001f9ec",
+    "bytes": 12
+  },
+  {
+    "address": 129528,
+    "name": "FUN_ram_0001f9f8",
+    "bytes": 12
+  },
+  {
+    "address": 129540,
+    "name": "FUN_ram_0001fa04",
+    "bytes": 12
+  },
+  {
+    "address": 129552,
+    "name": "FUN_ram_0001fa10",
+    "bytes": 12
+  },
+  {
+    "address": 129564,
+    "name": "FUN_ram_0001fa1c",
+    "bytes": 12
+  }
+]
