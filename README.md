@@ -31,7 +31,7 @@ Independent, work-in-progress static reverse engineering of the Dell Precision M
 
 **Further findings:** [Hybrid-power evidence, event dispatch and ACPI interfaces](docs/hybrid-power-and-event-path.md) confirms the 20% battery policy threshold (25% hysteresis), traces the queued derating event, identifies the ordinary Dell thermal-profile interface, and shows identical power tables and derating instructions in older EC A11. [Offline historical comparison](tools/compare-ec-policy.py).
 
-The exact ICCMAX field units, event source, and runtime state on A26 are outstanding. 
+**IRQ and conditional recovery:** [IRQ 9 and battery-policy recovery](docs/irq-and-recovery.md) identifies the event-register triplet, the battery-dependent peripheral threshold, and the conditional restoration path. The exact electrical source, ICCMAX field encoding, and runtime state on A26 remain outstanding. 
 
 ## Scope
 
