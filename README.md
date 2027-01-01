@@ -27,6 +27,8 @@ Independent, work-in-progress static reverse engineering of the Dell Precision M
 - Reproduce power table extraction offline:
   `python tools/export-power-profiles.py /path/to/M4800_EC_A14.bin --out power-profiles.csv`.
 
+**New:** [BIOS initialization and battery-dependent policy](docs/bios-throttling-driver.md) ties the A25 DellThrottlingDriver to BF selection and identifies the secondary key as nominal battery energy. The large-battery row can reach a calculated 32 W PL1 after six qualifying derating events. This closely matches the reported ceiling but is not a runtime diagnosis. An AC-only comparison is the next non-flash test. [Offline BF decoder](tools/decode-bf-profile.py).
+
 The exact ICCMAX field units, event source, and runtime state on A26 are outstanding. 
 
 ## Scope
